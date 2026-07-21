@@ -1,0 +1,22 @@
+export const COMMENTARY = {
+  kickoff: ['比赛开始，{home}率先开球。', '主裁判鸣哨，{home}与{away}的较量正式开始。'],
+  pass: ['{player}在中场从容分球，{team}继续组织。', '{player}送出一脚稳健的传递，{team}保持控球。'],
+  tackle: ['{player}抢断成功，{team}夺回球权。', '{player}及时上抢，将对手的推进化解。'],
+  dribble: ['{player}带球向前，摆脱了第一道防线。', '{player}在边路加速推进，制造了空间。'],
+  offside: ['{player}前插过早，边裁举旗示意越位。'],
+  shotOff: ['{player}起脚射门，可惜偏出了立柱。', '{player}的尝试没有压住，皮球高出横梁。'],
+  blocked: ['{player}的射门被防守球员封堵。'],
+  save: ['{player}的射门被{keeper}稳稳没收。', '{keeper}反应迅速，将{player}的射门扑出。'],
+  greatSave: ['精彩扑救！{keeper}飞身拒绝了{player}的必进球。'],
+  goal: ['球进了！{scorer}破门，{team}取得领先！', '进球！{scorer}冷静完成终结，{team}改写比分。'],
+  assist: ['球进了！{assist}送出妙传，{scorer}完成破门。'],
+  foul: ['{player}放倒对手，裁判判罚犯规。'],
+  yellow: ['{player}的犯规吃到黄牌。'],
+  red: ['红牌！{player}被罚离场，{team}将少一人作战。'],
+  injury: ['{player}倒在草地上，队医进场处理。'],
+  substitution: ['{team}换人：{incoming}替下{outgoing}。'],
+  tactical: ['{team}调整战术：{summary}。'],
+  half: ['上半场结束，比分暂时为 {homeScore}-{awayScore}。'],
+  second: ['下半场开始，双方重新投入比赛。'],
+  full: ['全场比赛结束，{home} {homeScore}-{awayScore} {away}。']
+};

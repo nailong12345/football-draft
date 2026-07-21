@@ -1,0 +1,17 @@
+import assert from 'node:assert/strict';
+import { readFile } from 'node:fs/promises';
+const memory = new Map(); globalThis.localStorage = { getItem: key => memory.get(key) ?? null, setItem: (key, value) => memory.set(key, String(value)), removeItem: key => memory.delete(key) };
+const [players, teams] = await Promise.all([readFile(new URL('../data/players.json', import.meta.url), 'utf8').then(JSON.parse), readFile(new URL('../data/teams.json', import.meta.url), 'utf8').then(JSON.parse)]);
+const game = await import('../js/gameState.js'); const lottery = await import('../js/draftLottery.js'); const model = await import('../js/playerModel.js'); const { autoSelectLineup } = await import('../js/lineupEngine.js'); const { calculateChemistry } = await import('../js/chemistry.js'); const { skipAiPicks } = await import('../js/aiDraft.js');
+const state = game.newGame(teams, players, teams[0].id);
+assert.equal(state.players.length, 240, '扩展后的球员池必须达到 240 人');
+assert.equal(model.validatePlayers(state.players).length, 0, '扩展球员必须通过结构验证');
+assert.equal(state.players.some(player => 'type' in player || 'clubs' in player), false, '运行时数据库不得保留现役/传奇分类或多俱乐部列表');
+assert.equal(new Set(state.players.map(player => player.displayName)).size, 240, '每名球员只能保留一个巅峰版本');
+assert.ok(state.players.every(player => player.primeClub && Number.isFinite(player.primeYear)), '每名球员必须拥有唯一巅峰俱乐部与年份');
+lottery.runDraftLottery(state); assert.equal(state.lotteryResult.length, 8); assert.equal(new Set(state.draftOrderIds).size, 8, '抽签不可重复球队'); const savedOrder = [...state.draftOrderIds]; lottery.runDraftLottery(state); assert.deepEqual(state.draftOrderIds, savedOrder, '刷新/重复调用不能重新抽签');
+lottery.revealAllLotteryResults(state); assert.equal(state.draftFlow.lotteryRevealIndex, 8, '一键公布必须展示全部八个顺位'); assert.ok(['PLAYER_PICK','AI_THINKING'].includes(state.draftFlow.stage), '一键公布后必须进入可开始选秀的阶段');
+const keeper = state.players.find(model.isGoalkeeper), outfielder = state.players.find(p => !model.isGoalkeeper(p)); assert.ok(keeper); assert.ok(model.calculateGoalkeeperRating(keeper) >= 45); assert.ok(model.calculateGoalkeeperRating(outfielder) < 30, '非门将不能获得高门将评分');
+const p = model.ensurePlayerSchema({ ...outfielder, primaryPositions: ['RW', 'CAM'], secondaryPositions: ['ST'], otherPositions: ['CM'] }); assert.equal(model.calculatePositionRating(p, 'RW').multiplier, 1); assert.equal(model.calculatePositionRating(p, 'CAM').multiplier, .98); assert.equal(model.calculatePositionRating(p, 'ST').multiplier, .92); assert.equal(model.calculatePositionRating(p, 'CM').multiplier, .76); assert.ok(model.calculatePositionRating(p, 'CB').multiplier < .5);
+const club = state.players.find(x => x.primeClub); const mate = model.ensurePlayerSchema({ ...state.players.find(x => x.id !== club.id), id: 'chem-test', primeClub: club.primeClub, clubs: ['不相同'] }); const noMate = { ...mate, id: 'chem-none', primeClub: '无关俱乐部' }; const makeTeam = second => ({ roster: [club, second, ...state.players.filter(x => x.id !== club.id && x.id !== second.id).slice(0, 9)], lineup: [], tactics: {} }); const withClub = makeTeam(mate), withoutClub = makeTeam(noMate); withClub.lineup = withClub.roster.map((x, i) => ({ playerId: x.id, slot: i === 0 ? 'GK' : 'ST' })); withoutClub.lineup = withoutClub.roster.map((x, i) => ({ playerId: x.id, slot: i === 0 ? 'GK' : 'ST' })); assert.ok(calculateChemistry(withClub).value >= calculateChemistry(withoutClub).value, '巅峰俱乐部必须提供化学反应');
+console.log('✓ 第六阶段抽签、240 人数据池、门将评分、多位置与巅峰俱乐部化学测试通过。');

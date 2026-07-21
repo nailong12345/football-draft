@@ -1,0 +1,59 @@
+/* Portrait tactical pitch: goalkeeper at the bottom, forwards at the top. */
+.pitch.tactical-pitch {
+  position: relative;
+  display: block;
+  width: min(100%, 520px);
+  height: clamp(560px, 72vw, 720px);
+  margin: 14px auto 0;
+  overflow: hidden;
+  isolation: isolate;
+  padding: 0;
+  background:
+    repeating-linear-gradient(0deg, rgba(255,255,255,.035) 0 9.1%, rgba(0,0,0,.045) 9.1% 18.2%),
+    linear-gradient(145deg, #147255, #0b513f 55%, #104638);
+}
+
+.tactical-pitch::before {
+  content: '';
+  position: absolute;
+  z-index: 0;
+  inset: 3%;
+  border: 2px solid rgba(225,255,239,.78);
+  pointer-events: none;
+}
+
+.pitch-markings { position:absolute; z-index:0; inset:0; color:rgba(225,255,239,.78); pointer-events:none; }
+.pitch-markings i { position:absolute; display:block; box-sizing:border-box; }
+.centre-line { left:3%; right:3%; top:50%; height:2px; background:currentColor; }
+.centre-circle { left:50%; top:50%; width:28%; aspect-ratio:1; border:2px solid currentColor; border-radius:50%; transform:translate(-50%,-50%); }
+.penalty-box { left:20%; width:60%; height:18%; border:2px solid currentColor; }
+.penalty-box.top { top:3%; border-top:0; }
+.penalty-box.bottom { bottom:3%; border-bottom:0; }
+.goal-box { left:35%; width:30%; height:7%; border:2px solid currentColor; }
+.goal-box.top { top:3%; border-top:0; }
+.goal-box.bottom { bottom:3%; border-bottom:0; }
+.penalty-spot { left:50%; width:6px; height:6px; border-radius:50%; background:currentColor; transform:translateX(-50%); }
+.penalty-spot.top { top:15.5%; }
+.penalty-spot.bottom { bottom:15.5%; }
+
+.tactical-pitch .slot {
+  position:absolute;
+  z-index:1;
+  left:var(--pitch-x);
+  top:var(--pitch-y);
+  width:clamp(88px, 30%, 142px);
+  min-height:61px;
+  transform:translate(-50%,-50%);
+  padding:6px 7px;
+  background:rgba(10,41,59,.95);
+  box-shadow:0 7px 17px rgba(0,0,0,.22);
+  transition:transform .16s ease,box-shadow .16s ease,background .16s ease;
+}
+.tactical-pitch .slot:hover,.tactical-pitch .slot:focus-visible { transform:translate(-50%,-50%) scale(1.05); background:#173c55; box-shadow:0 8px 24px rgba(0,0,0,.36); outline:2px solid #fff; }
+
+@media (max-width:760px) {
+  .pitch.tactical-pitch { width:100%; height:570px; }
+  .tactical-pitch .slot { width:clamp(66px, 30%, 95px); min-height:51px; padding:4px; }
+  .tactical-pitch .slot b { font-size:10px; margin:3px 0; }
+  .tactical-pitch .slot small,.tactical-pitch .slot span { font-size:8px; }
+}

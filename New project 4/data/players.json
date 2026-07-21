@@ -1,0 +1,5635 @@
+[
+  {
+    "id": "messi",
+    "name": "Lionel Messi",
+    "displayName": "梅西",
+    "nationality": "阿根廷",
+    "type": "传奇",
+    "peakYear": 2012,
+    "position": "FW",
+    "secondaryPositions": [
+      "AM"
+    ],
+    "foot": "左",
+    "overall": 99,
+    "pace": 92,
+    "shooting": 98,
+    "passing": 99,
+    "dribbling": 100,
+    "defending": 40,
+    "physical": 72,
+    "stamina": 82,
+    "creativity": 100,
+    "offBall": 97,
+    "defensiveAwareness": 45,
+    "consistency": 99,
+    "bigGame": 100,
+    "leadership": 88,
+    "injuryProneness": 25,
+    "traits": [
+      "魔术左脚",
+      "组织核心"
+    ],
+    "clubs": [
+      "巴塞罗那",
+      "巴黎圣日耳曼"
+    ],
+    "image": "assets/players/messi.jpg"
+  },
+  {
+    "id": "ronaldo",
+    "name": "Cristiano Ronaldo",
+    "displayName": "C. 罗纳尔多",
+    "nationality": "葡萄牙",
+    "type": "传奇",
+    "peakYear": 2014,
+    "position": "FW",
+    "secondaryPositions": [
+      "LW"
+    ],
+    "foot": "右",
+    "overall": 98,
+    "pace": 94,
+    "shooting": 99,
+    "passing": 84,
+    "dribbling": 93,
+    "defending": 38,
+    "physical": 94,
+    "stamina": 96,
+    "creativity": 83,
+    "offBall": 99,
+    "defensiveAwareness": 38,
+    "consistency": 97,
+    "bigGame": 100,
+    "leadership": 95,
+    "injuryProneness": 24,
+    "traits": [
+      "禁区之王",
+      "头球大师"
+    ],
+    "clubs": [
+      "曼联",
+      "皇家马德里",
+      "尤文图斯"
+    ],
+    "image": "assets/players/ronaldo.jpg"
+  },
+  {
+    "id": "pele",
+    "name": "Pele",
+    "displayName": "贝利",
+    "nationality": "巴西",
+    "type": "传奇",
+    "peakYear": 1961,
+    "position": "FW",
+    "secondaryPositions": [
+      "AM"
+    ],
+    "foot": "右",
+    "overall": 98,
+    "pace": 95,
+    "shooting": 98,
+    "passing": 91,
+    "dribbling": 97,
+    "defending": 42,
+    "physical": 82,
+    "stamina": 90,
+    "creativity": 94,
+    "offBall": 98,
+    "defensiveAwareness": 40,
+    "consistency": 98,
+    "bigGame": 100,
+    "leadership": 92,
+    "injuryProneness": 20,
+    "traits": [
+      "球王",
+      "全能射手"
+    ],
+    "clubs": [
+      "桑托斯",
+      "纽约宇宙"
+    ],
+    "image": "assets/players/pele.jpg"
+  },
+  {
+    "id": "maradona",
+    "name": "Diego Maradona",
+    "displayName": "马拉多纳",
+    "nationality": "阿根廷",
+    "type": "传奇",
+    "peakYear": 1986,
+    "position": "AM",
+    "secondaryPositions": [
+      "FW"
+    ],
+    "foot": "左",
+    "overall": 98,
+    "pace": 91,
+    "shooting": 94,
+    "passing": 98,
+    "dribbling": 100,
+    "defending": 35,
+    "physical": 76,
+    "stamina": 83,
+    "creativity": 100,
+    "offBall": 93,
+    "defensiveAwareness": 37,
+    "consistency": 96,
+    "bigGame": 100,
+    "leadership": 93,
+    "injuryProneness": 38,
+    "traits": [
+      "盘带大师",
+      "关键先生"
+    ],
+    "clubs": [
+      "巴塞罗那",
+      "那不勒斯"
+    ],
+    "image": "assets/players/maradona.jpg"
+  },
+  {
+    "id": "cruyff",
+    "name": "Johan Cruyff",
+    "displayName": "克鲁伊夫",
+    "nationality": "荷兰",
+    "type": "传奇",
+    "peakYear": 1974,
+    "position": "FW",
+    "secondaryPositions": [
+      "AM"
+    ],
+    "foot": "右",
+    "overall": 97,
+    "pace": 94,
+    "shooting": 92,
+    "passing": 96,
+    "dribbling": 98,
+    "defending": 48,
+    "physical": 73,
+    "stamina": 91,
+    "creativity": 99,
+    "offBall": 97,
+    "defensiveAwareness": 48,
+    "consistency": 97,
+    "bigGame": 96,
+    "leadership": 94,
+    "injuryProneness": 28,
+    "traits": [
+      "全攻全守",
+      "空间大师"
+    ],
+    "clubs": [
+      "阿贾克斯",
+      "巴塞罗那"
+    ],
+    "image": "assets/players/cruyff.jpg"
+  },
+  {
+    "id": "zidane",
+    "name": "Zinedine Zidane",
+    "displayName": "齐达内",
+    "nationality": "法国",
+    "type": "传奇",
+    "peakYear": 2002,
+    "position": "AM",
+    "secondaryPositions": [
+      "CM"
+    ],
+    "foot": "右",
+    "overall": 97,
+    "pace": 82,
+    "shooting": 91,
+    "passing": 98,
+    "dribbling": 97,
+    "defending": 63,
+    "physical": 84,
+    "stamina": 89,
+    "creativity": 99,
+    "offBall": 90,
+    "defensiveAwareness": 63,
+    "consistency": 96,
+    "bigGame": 99,
+    "leadership": 95,
+    "injuryProneness": 26,
+    "traits": [
+      "优雅大师",
+      "大场面"
+    ],
+    "clubs": [
+      "尤文图斯",
+      "皇家马德里"
+    ],
+    "image": "assets/players/zidane.jpg"
+  },
+  {
+    "id": "ronaldinho",
+    "name": "Ronaldinho",
+    "displayName": "罗纳尔迪尼奥",
+    "nationality": "巴西",
+    "type": "传奇",
+    "peakYear": 2005,
+    "position": "AM",
+    "secondaryPositions": [
+      "LW"
+    ],
+    "foot": "右",
+    "overall": 96,
+    "pace": 91,
+    "shooting": 89,
+    "passing": 96,
+    "dribbling": 100,
+    "defending": 38,
+    "physical": 77,
+    "stamina": 84,
+    "creativity": 100,
+    "offBall": 89,
+    "defensiveAwareness": 35,
+    "consistency": 92,
+    "bigGame": 96,
+    "leadership": 84,
+    "injuryProneness": 31,
+    "traits": [
+      "彩虹过人",
+      "任意球专家"
+    ],
+    "clubs": [
+      "巴黎圣日耳曼",
+      "巴塞罗那",
+      "AC米兰"
+    ],
+    "image": "assets/players/ronaldinho.jpg"
+  },
+  {
+    "id": "xavi",
+    "name": "Xavi",
+    "displayName": "哈维",
+    "nationality": "西班牙",
+    "type": "传奇",
+    "peakYear": 2011,
+    "position": "CM",
+    "secondaryPositions": [
+      "DM"
+    ],
+    "foot": "右",
+    "overall": 96,
+    "pace": 70,
+    "shooting": 82,
+    "passing": 99,
+    "dribbling": 94,
+    "defending": 72,
+    "physical": 69,
+    "stamina": 96,
+    "creativity": 99,
+    "offBall": 91,
+    "defensiveAwareness": 78,
+    "consistency": 99,
+    "bigGame": 97,
+    "leadership": 91,
+    "injuryProneness": 18,
+    "traits": [
+      "节拍器",
+      "控球大师"
+    ],
+    "clubs": [
+      "巴塞罗那"
+    ],
+    "image": "assets/players/xavi.jpg"
+  },
+  {
+    "id": "iniesta",
+    "name": "Andres Iniesta",
+    "displayName": "伊涅斯塔",
+    "nationality": "西班牙",
+    "type": "传奇",
+    "peakYear": 2012,
+    "position": "CM",
+    "secondaryPositions": [
+      "AM"
+    ],
+    "foot": "右",
+    "overall": 96,
+    "pace": 79,
+    "shooting": 84,
+    "passing": 97,
+    "dribbling": 98,
+    "defending": 64,
+    "physical": 67,
+    "stamina": 92,
+    "creativity": 99,
+    "offBall": 92,
+    "defensiveAwareness": 66,
+    "consistency": 98,
+    "bigGame": 99,
+    "leadership": 87,
+    "injuryProneness": 27,
+    "traits": [
+      "油炸丸子",
+      "决赛先生"
+    ],
+    "clubs": [
+      "巴塞罗那",
+      "神户胜利船"
+    ],
+    "image": "assets/players/iniesta.jpg"
+  },
+  {
+    "id": "modric",
+    "name": "Luka Modric",
+    "displayName": "莫德里奇",
+    "nationality": "克罗地亚",
+    "type": "现役",
+    "peakYear": 2018,
+    "position": "CM",
+    "secondaryPositions": [
+      "AM"
+    ],
+    "foot": "右",
+    "overall": 95,
+    "pace": 78,
+    "shooting": 84,
+    "passing": 98,
+    "dribbling": 94,
+    "defending": 73,
+    "physical": 71,
+    "stamina": 94,
+    "creativity": 98,
+    "offBall": 89,
+    "defensiveAwareness": 75,
+    "consistency": 97,
+    "bigGame": 98,
+    "leadership": 91,
+    "injuryProneness": 20,
+    "traits": [
+      "外脚背",
+      "中场引擎"
+    ],
+    "clubs": [
+      "托特纳姆热刺",
+      "皇家马德里"
+    ],
+    "image": "assets/players/modric.jpg"
+  },
+  {
+    "id": "maldini",
+    "name": "Paolo Maldini",
+    "displayName": "马尔蒂尼",
+    "nationality": "意大利",
+    "type": "传奇",
+    "peakYear": 1994,
+    "position": "LB",
+    "secondaryPositions": [
+      "CB"
+    ],
+    "foot": "左",
+    "overall": 97,
+    "pace": 88,
+    "shooting": 68,
+    "passing": 84,
+    "dribbling": 82,
+    "defending": 99,
+    "physical": 88,
+    "stamina": 97,
+    "creativity": 75,
+    "offBall": 73,
+    "defensiveAwareness": 100,
+    "consistency": 99,
+    "bigGame": 98,
+    "leadership": 99,
+    "injuryProneness": 14,
+    "traits": [
+      "防线领袖",
+      "精准铲断"
+    ],
+    "clubs": [
+      "AC米兰"
+    ],
+    "image": "assets/players/maldini.jpg"
+  },
+  {
+    "id": "beckenbauer",
+    "name": "Franz Beckenbauer",
+    "displayName": "贝肯鲍尔",
+    "nationality": "德国",
+    "type": "传奇",
+    "peakYear": 1974,
+    "position": "CB",
+    "secondaryPositions": [
+      "DM"
+    ],
+    "foot": "右",
+    "overall": 97,
+    "pace": 84,
+    "shooting": 77,
+    "passing": 93,
+    "dribbling": 88,
+    "defending": 98,
+    "physical": 84,
+    "stamina": 91,
+    "creativity": 89,
+    "offBall": 78,
+    "defensiveAwareness": 99,
+    "consistency": 98,
+    "bigGame": 99,
+    "leadership": 100,
+    "injuryProneness": 17,
+    "traits": [
+      "自由人",
+      "后场组织"
+    ],
+    "clubs": [
+      "拜仁慕尼黑",
+      "纽约宇宙"
+    ],
+    "image": "assets/players/beckenbauer.jpg"
+  },
+  {
+    "id": "ramos",
+    "name": "Sergio Ramos",
+    "displayName": "拉莫斯",
+    "nationality": "西班牙",
+    "type": "传奇",
+    "peakYear": 2014,
+    "position": "CB",
+    "secondaryPositions": [
+      "RB"
+    ],
+    "foot": "右",
+    "overall": 96,
+    "pace": 82,
+    "shooting": 75,
+    "passing": 83,
+    "dribbling": 76,
+    "defending": 97,
+    "physical": 94,
+    "stamina": 93,
+    "creativity": 72,
+    "offBall": 80,
+    "defensiveAwareness": 98,
+    "consistency": 94,
+    "bigGame": 99,
+    "leadership": 99,
+    "injuryProneness": 25,
+    "traits": [
+      "带刀后卫",
+      "铁血队长"
+    ],
+    "clubs": [
+      "塞维利亚",
+      "皇家马德里"
+    ],
+    "image": "assets/players/ramos.jpg"
+  },
+  {
+    "id": "cafu",
+    "name": "Cafu",
+    "displayName": "卡福",
+    "nationality": "巴西",
+    "type": "传奇",
+    "peakYear": 2002,
+    "position": "RB",
+    "secondaryPositions": [
+      "RM"
+    ],
+    "foot": "右",
+    "overall": 95,
+    "pace": 96,
+    "shooting": 65,
+    "passing": 85,
+    "dribbling": 86,
+    "defending": 91,
+    "physical": 85,
+    "stamina": 100,
+    "creativity": 79,
+    "offBall": 88,
+    "defensiveAwareness": 93,
+    "consistency": 97,
+    "bigGame": 98,
+    "leadership": 93,
+    "injuryProneness": 16,
+    "traits": [
+      "永动机",
+      "边路走廊"
+    ],
+    "clubs": [
+      "罗马",
+      "AC米兰"
+    ],
+    "image": "assets/players/cafu.jpg"
+  },
+  {
+    "id": "robertocarlos",
+    "name": "Roberto Carlos",
+    "displayName": "罗伯托·卡洛斯",
+    "nationality": "巴西",
+    "type": "传奇",
+    "peakYear": 2002,
+    "position": "LB",
+    "secondaryPositions": [
+      "LW"
+    ],
+    "foot": "左",
+    "overall": 95,
+    "pace": 97,
+    "shooting": 86,
+    "passing": 84,
+    "dribbling": 85,
+    "defending": 89,
+    "physical": 88,
+    "stamina": 96,
+    "creativity": 80,
+    "offBall": 89,
+    "defensiveAwareness": 90,
+    "consistency": 95,
+    "bigGame": 97,
+    "leadership": 88,
+    "injuryProneness": 21,
+    "traits": [
+      "重炮任意球",
+      "奔袭"
+    ],
+    "clubs": [
+      "国际米兰",
+      "皇家马德里"
+    ],
+    "image": "assets/players/robertocarlos.jpg"
+  },
+  {
+    "id": "van_dijk",
+    "name": "Virgil van Dijk",
+    "displayName": "范戴克",
+    "nationality": "荷兰",
+    "type": "现役",
+    "peakYear": 2019,
+    "position": "CB",
+    "secondaryPositions": [
+      "LB"
+    ],
+    "foot": "右",
+    "overall": 95,
+    "pace": 84,
+    "shooting": 62,
+    "passing": 82,
+    "dribbling": 73,
+    "defending": 97,
+    "physical": 96,
+    "stamina": 91,
+    "creativity": 67,
+    "offBall": 70,
+    "defensiveAwareness": 98,
+    "consistency": 96,
+    "bigGame": 94,
+    "leadership": 94,
+    "injuryProneness": 24,
+    "traits": [
+      "制空统治",
+      "冷静防守"
+    ],
+    "clubs": [
+      "南安普顿",
+      "利物浦"
+    ],
+    "image": "assets/players/van_dijk.jpg"
+  },
+  {
+    "id": "neuer",
+    "name": "Manuel Neuer",
+    "displayName": "诺伊尔",
+    "nationality": "德国",
+    "type": "传奇",
+    "peakYear": 2014,
+    "position": "GK",
+    "secondaryPositions": [],
+    "foot": "右",
+    "overall": 96,
+    "pace": 62,
+    "shooting": 30,
+    "passing": 86,
+    "dribbling": 72,
+    "defending": 30,
+    "physical": 91,
+    "stamina": 84,
+    "creativity": 75,
+    "offBall": 45,
+    "defensiveAwareness": 94,
+    "consistency": 97,
+    "bigGame": 99,
+    "leadership": 95,
+    "injuryProneness": 25,
+    "traits": [
+      "门卫",
+      "出击大师"
+    ],
+    "clubs": [
+      "沙尔克04",
+      "拜仁慕尼黑"
+    ],
+    "image": "assets/players/neuer.jpg"
+  },
+  {
+    "id": "buffon",
+    "name": "Gianluigi Buffon",
+    "displayName": "布冯",
+    "nationality": "意大利",
+    "type": "传奇",
+    "peakYear": 2006,
+    "position": "GK",
+    "secondaryPositions": [],
+    "foot": "右",
+    "overall": 96,
+    "pace": 55,
+    "shooting": 22,
+    "passing": 72,
+    "dribbling": 60,
+    "defending": 28,
+    "physical": 94,
+    "stamina": 89,
+    "creativity": 54,
+    "offBall": 38,
+    "defensiveAwareness": 98,
+    "consistency": 99,
+    "bigGame": 99,
+    "leadership": 99,
+    "injuryProneness": 20,
+    "traits": [
+      "门线之神",
+      "领袖"
+    ],
+    "clubs": [
+      "帕尔马",
+      "尤文图斯"
+    ],
+    "image": "assets/players/buffon.jpg"
+  },
+  {
+    "id": "courtois",
+    "name": "Thibaut Courtois",
+    "displayName": "库尔图瓦",
+    "nationality": "比利时",
+    "type": "现役",
+    "peakYear": 2022,
+    "position": "GK",
+    "secondaryPositions": [],
+    "foot": "左",
+    "overall": 95,
+    "pace": 53,
+    "shooting": 20,
+    "passing": 74,
+    "dribbling": 59,
+    "defending": 30,
+    "physical": 95,
+    "stamina": 85,
+    "creativity": 58,
+    "offBall": 40,
+    "defensiveAwareness": 97,
+    "consistency": 96,
+    "bigGame": 98,
+    "leadership": 85,
+    "injuryProneness": 30,
+    "traits": [
+      "巨人门将",
+      "一对一"
+    ],
+    "clubs": [
+      "马德里竞技",
+      "切尔西",
+      "皇家马德里"
+    ],
+    "image": "assets/players/courtois.jpg"
+  },
+  {
+    "id": "kdb",
+    "name": "Kevin De Bruyne",
+    "displayName": "德布劳内",
+    "nationality": "比利时",
+    "type": "现役",
+    "peakYear": 2020,
+    "position": "CM",
+    "secondaryPositions": [
+      "AM"
+    ],
+    "foot": "右",
+    "overall": 96,
+    "pace": 80,
+    "shooting": 91,
+    "passing": 100,
+    "dribbling": 91,
+    "defending": 65,
+    "physical": 78,
+    "stamina": 92,
+    "creativity": 100,
+    "offBall": 92,
+    "defensiveAwareness": 66,
+    "consistency": 96,
+    "bigGame": 97,
+    "leadership": 90,
+    "injuryProneness": 35,
+    "traits": [
+      "手术刀传球",
+      "远射"
+    ],
+    "clubs": [
+      "沃尔夫斯堡",
+      "曼城"
+    ],
+    "image": "assets/players/kdb.jpg"
+  },
+  {
+    "id": "haaland",
+    "name": "Erling Haaland",
+    "displayName": "哈兰德",
+    "nationality": "挪威",
+    "type": "现役",
+    "peakYear": 2023,
+    "position": "FW",
+    "secondaryPositions": [],
+    "foot": "左",
+    "overall": 95,
+    "pace": 94,
+    "shooting": 98,
+    "passing": 73,
+    "dribbling": 82,
+    "defending": 44,
+    "physical": 96,
+    "stamina": 91,
+    "creativity": 69,
+    "offBall": 99,
+    "defensiveAwareness": 42,
+    "consistency": 95,
+    "bigGame": 95,
+    "leadership": 83,
+    "injuryProneness": 29,
+    "traits": [
+      "终结机器",
+      "冲刺"
+    ],
+    "clubs": [
+      "多特蒙德",
+      "曼城"
+    ],
+    "image": "assets/players/haaland.jpg"
+  },
+  {
+    "id": "mbappe",
+    "name": "Kylian Mbappe",
+    "displayName": "姆巴佩",
+    "nationality": "法国",
+    "type": "现役",
+    "peakYear": 2024,
+    "position": "FW",
+    "secondaryPositions": [
+      "LW"
+    ],
+    "foot": "右",
+    "overall": 96,
+    "pace": 100,
+    "shooting": 95,
+    "passing": 86,
+    "dribbling": 97,
+    "defending": 39,
+    "physical": 82,
+    "stamina": 91,
+    "creativity": 88,
+    "offBall": 98,
+    "defensiveAwareness": 40,
+    "consistency": 96,
+    "bigGame": 97,
+    "leadership": 86,
+    "injuryProneness": 23,
+    "traits": [
+      "闪电速度",
+      "反击利器"
+    ],
+    "clubs": [
+      "摩纳哥",
+      "巴黎圣日耳曼",
+      "皇家马德里"
+    ],
+    "image": "assets/players/mbappe.jpg"
+  },
+  {
+    "id": "salah",
+    "name": "Mohamed Salah",
+    "displayName": "萨拉赫",
+    "nationality": "埃及",
+    "type": "现役",
+    "peakYear": 2018,
+    "position": "FW",
+    "secondaryPositions": [
+      "RW"
+    ],
+    "foot": "左",
+    "overall": 94,
+    "pace": 93,
+    "shooting": 94,
+    "passing": 84,
+    "dribbling": 92,
+    "defending": 45,
+    "physical": 77,
+    "stamina": 94,
+    "creativity": 85,
+    "offBall": 97,
+    "defensiveAwareness": 45,
+    "consistency": 96,
+    "bigGame": 94,
+    "leadership": 86,
+    "injuryProneness": 18,
+    "traits": [
+      "内切射门",
+      "高效"
+    ],
+    "clubs": [
+      "罗马",
+      "利物浦"
+    ],
+    "image": "assets/players/salah.jpg"
+  },
+  {
+    "id": "kane",
+    "name": "Harry Kane",
+    "displayName": "凯恩",
+    "nationality": "英格兰",
+    "type": "现役",
+    "peakYear": 2024,
+    "position": "FW",
+    "secondaryPositions": [
+      "AM"
+    ],
+    "foot": "右",
+    "overall": 94,
+    "pace": 78,
+    "shooting": 97,
+    "passing": 91,
+    "dribbling": 84,
+    "defending": 50,
+    "physical": 87,
+    "stamina": 91,
+    "creativity": 88,
+    "offBall": 96,
+    "defensiveAwareness": 50,
+    "consistency": 96,
+    "bigGame": 94,
+    "leadership": 94,
+    "injuryProneness": 24,
+    "traits": [
+      "回撤策应",
+      "精准终结"
+    ],
+    "clubs": [
+      "托特纳姆热刺",
+      "拜仁慕尼黑"
+    ],
+    "image": "assets/players/kane.jpg"
+  },
+  {
+    "id": "benzema",
+    "name": "Karim Benzema",
+    "displayName": "本泽马",
+    "nationality": "法国",
+    "type": "传奇",
+    "peakYear": 2022,
+    "position": "FW",
+    "secondaryPositions": [
+      "AM"
+    ],
+    "foot": "右",
+    "overall": 94,
+    "pace": 80,
+    "shooting": 95,
+    "passing": 90,
+    "dribbling": 90,
+    "defending": 42,
+    "physical": 84,
+    "stamina": 88,
+    "creativity": 88,
+    "offBall": 96,
+    "defensiveAwareness": 40,
+    "consistency": 95,
+    "bigGame": 98,
+    "leadership": 91,
+    "injuryProneness": 22,
+    "traits": [
+      "全能中锋",
+      "连线大师"
+    ],
+    "clubs": [
+      "里昂",
+      "皇家马德里"
+    ],
+    "image": "assets/players/benzema.jpg"
+  },
+  {
+    "id": "casemiro",
+    "name": "Casemiro",
+    "displayName": "卡塞米罗",
+    "nationality": "巴西",
+    "type": "现役",
+    "peakYear": 2021,
+    "position": "DM",
+    "secondaryPositions": [
+      "CB"
+    ],
+    "foot": "右",
+    "overall": 93,
+    "pace": 68,
+    "shooting": 73,
+    "passing": 80,
+    "dribbling": 76,
+    "defending": 96,
+    "physical": 92,
+    "stamina": 90,
+    "creativity": 70,
+    "offBall": 71,
+    "defensiveAwareness": 98,
+    "consistency": 95,
+    "bigGame": 96,
+    "leadership": 90,
+    "injuryProneness": 23,
+    "traits": [
+      "屏障",
+      "抢断"
+    ],
+    "clubs": [
+      "波尔图",
+      "皇家马德里",
+      "曼联"
+    ],
+    "image": "assets/players/casemiro.jpg"
+  },
+  {
+    "id": "kante",
+    "name": "N'Golo Kante",
+    "displayName": "坎特",
+    "nationality": "法国",
+    "type": "传奇",
+    "peakYear": 2017,
+    "position": "DM",
+    "secondaryPositions": [
+      "CM"
+    ],
+    "foot": "右",
+    "overall": 93,
+    "pace": 82,
+    "shooting": 68,
+    "passing": 82,
+    "dribbling": 84,
+    "defending": 97,
+    "physical": 79,
+    "stamina": 100,
+    "creativity": 72,
+    "offBall": 86,
+    "defensiveAwareness": 99,
+    "consistency": 98,
+    "bigGame": 97,
+    "leadership": 83,
+    "injuryProneness": 23,
+    "traits": [
+      "拦截大师",
+      "覆盖全场"
+    ],
+    "clubs": [
+      "莱斯特城",
+      "切尔西"
+    ],
+    "image": "assets/players/kante.jpg"
+  },
+  {
+    "id": "lahm",
+    "name": "Philipp Lahm",
+    "displayName": "拉姆",
+    "nationality": "德国",
+    "type": "传奇",
+    "peakYear": 2014,
+    "position": "RB",
+    "secondaryPositions": [
+      "DM",
+      "LB"
+    ],
+    "foot": "右",
+    "overall": 94,
+    "pace": 86,
+    "shooting": 70,
+    "passing": 88,
+    "dribbling": 88,
+    "defending": 95,
+    "physical": 72,
+    "stamina": 96,
+    "creativity": 82,
+    "offBall": 86,
+    "defensiveAwareness": 97,
+    "consistency": 99,
+    "bigGame": 97,
+    "leadership": 96,
+    "injuryProneness": 16,
+    "traits": [
+      "战术万金油",
+      "精准传球"
+    ],
+    "clubs": [
+      "拜仁慕尼黑"
+    ],
+    "image": "assets/players/lahm.jpg"
+  },
+  {
+    "id": "vidic",
+    "name": "Nemanja Vidic",
+    "displayName": "维迪奇",
+    "nationality": "塞尔维亚",
+    "type": "传奇",
+    "peakYear": 2009,
+    "position": "CB",
+    "secondaryPositions": [],
+    "foot": "右",
+    "overall": 93,
+    "pace": 72,
+    "shooting": 56,
+    "passing": 70,
+    "dribbling": 63,
+    "defending": 98,
+    "physical": 96,
+    "stamina": 88,
+    "creativity": 55,
+    "offBall": 63,
+    "defensiveAwareness": 99,
+    "consistency": 95,
+    "bigGame": 96,
+    "leadership": 94,
+    "injuryProneness": 28,
+    "traits": [
+      "铁闸",
+      "制空"
+    ],
+    "clubs": [
+      "莫斯科斯巴达",
+      "曼联"
+    ],
+    "image": "assets/players/vidic.jpg"
+  },
+  {
+    "id": "schmeichel",
+    "name": "Peter Schmeichel",
+    "displayName": "舒梅切尔",
+    "nationality": "丹麦",
+    "type": "传奇",
+    "peakYear": 1999,
+    "position": "GK",
+    "secondaryPositions": [],
+    "foot": "右",
+    "overall": 94,
+    "pace": 58,
+    "shooting": 25,
+    "passing": 71,
+    "dribbling": 55,
+    "defending": 28,
+    "physical": 97,
+    "stamina": 88,
+    "creativity": 52,
+    "offBall": 36,
+    "defensiveAwareness": 97,
+    "consistency": 97,
+    "bigGame": 99,
+    "leadership": 98,
+    "injuryProneness": 18,
+    "traits": [
+      "大嗓门",
+      "点球杀手"
+    ],
+    "clubs": [
+      "曼联",
+      "阿斯顿维拉"
+    ],
+    "image": "assets/players/schmeichel.jpg"
+  },
+  {
+    "id": "alisson",
+    "name": "Alisson Becker",
+    "displayName": "阿利松",
+    "nationality": "巴西",
+    "type": "现役",
+    "peakYear": 2019,
+    "position": "GK",
+    "secondaryPositions": [],
+    "foot": "右",
+    "overall": 93,
+    "pace": 60,
+    "shooting": 20,
+    "passing": 78,
+    "dribbling": 66,
+    "defending": 29,
+    "physical": 89,
+    "stamina": 82,
+    "creativity": 64,
+    "offBall": 40,
+    "defensiveAwareness": 96,
+    "consistency": 96,
+    "bigGame": 96,
+    "leadership": 85,
+    "injuryProneness": 21,
+    "traits": [
+      "反应神速",
+      "长传发动"
+    ],
+    "clubs": [
+      "罗马",
+      "利物浦"
+    ],
+    "image": "assets/players/alisson.jpg"
+  },
+  {
+    "id": "bellingham",
+    "name": "Jude Bellingham",
+    "displayName": "贝林厄姆",
+    "nationality": "英格兰",
+    "type": "现役",
+    "peakYear": 2024,
+    "position": "CM",
+    "secondaryPositions": [
+      "AM"
+    ],
+    "foot": "右",
+    "overall": 93,
+    "pace": 84,
+    "shooting": 88,
+    "passing": 87,
+    "dribbling": 90,
+    "defending": 77,
+    "physical": 86,
+    "stamina": 96,
+    "creativity": 87,
+    "offBall": 95,
+    "defensiveAwareness": 78,
+    "consistency": 92,
+    "bigGame": 94,
+    "leadership": 88,
+    "injuryProneness": 19,
+    "traits": [
+      "后插上",
+      "全能中场"
+    ],
+    "clubs": [
+      "多特蒙德",
+      "皇家马德里"
+    ],
+    "image": "assets/players/bellingham.jpg"
+  },
+  {
+    "id": "rodri",
+    "name": "Rodri",
+    "displayName": "罗德里",
+    "nationality": "西班牙",
+    "type": "现役",
+    "peakYear": 2024,
+    "position": "DM",
+    "secondaryPositions": [
+      "CM"
+    ],
+    "foot": "右",
+    "overall": 94,
+    "pace": 70,
+    "shooting": 79,
+    "passing": 91,
+    "dribbling": 82,
+    "defending": 96,
+    "physical": 88,
+    "stamina": 94,
+    "creativity": 84,
+    "offBall": 82,
+    "defensiveAwareness": 98,
+    "consistency": 98,
+    "bigGame": 96,
+    "leadership": 89,
+    "injuryProneness": 22,
+    "traits": [
+      "中场定海神针",
+      "远射"
+    ],
+    "clubs": [
+      "马德里竞技",
+      "曼城"
+    ],
+    "image": "assets/players/rodri.jpg"
+  },
+  {
+    "id": "scout-GK-1",
+    "name": "守门员候选 01",
+    "displayName": "守门员候选 01",
+    "nationality": "西班牙",
+    "type": "传奇",
+    "peakYear": 1998,
+    "position": "GK",
+    "secondaryPositions": [],
+    "foot": "左",
+    "overall": 90,
+    "pace": 90,
+    "shooting": 62,
+    "passing": 88,
+    "dribbling": 90,
+    "defending": 43,
+    "physical": 92,
+    "stamina": 94,
+    "creativity": 90,
+    "offBall": 93,
+    "defensiveAwareness": 43,
+    "consistency": 93,
+    "bigGame": 92,
+    "leadership": 70,
+    "injuryProneness": 15,
+    "traits": [
+      "门线反应"
+    ],
+    "clubs": [
+      "皇家马德里"
+    ],
+    "image": "assets/players/scout-GK-1.jpg"
+  },
+  {
+    "id": "scout-GK-2",
+    "name": "守门员候选 02",
+    "displayName": "守门员候选 02",
+    "nationality": "巴西",
+    "type": "现役",
+    "peakYear": 2021,
+    "position": "GK",
+    "secondaryPositions": [],
+    "foot": "右",
+    "overall": 89,
+    "pace": 89,
+    "shooting": 63,
+    "passing": 87,
+    "dribbling": 89,
+    "defending": 44,
+    "physical": 91,
+    "stamina": 93,
+    "creativity": 89,
+    "offBall": 92,
+    "defensiveAwareness": 44,
+    "consistency": 92,
+    "bigGame": 91,
+    "leadership": 71,
+    "injuryProneness": 16,
+    "traits": [
+      "门线反应"
+    ],
+    "clubs": [
+      "巴塞罗那"
+    ],
+    "image": "assets/players/scout-GK-2.jpg"
+  },
+  {
+    "id": "scout-GK-3",
+    "name": "守门员候选 03",
+    "displayName": "守门员候选 03",
+    "nationality": "法国",
+    "type": "现役",
+    "peakYear": 2020,
+    "position": "GK",
+    "secondaryPositions": [],
+    "foot": "右",
+    "overall": 88,
+    "pace": 88,
+    "shooting": 64,
+    "passing": 86,
+    "dribbling": 88,
+    "defending": 45,
+    "physical": 90,
+    "stamina": 92,
+    "creativity": 88,
+    "offBall": 91,
+    "defensiveAwareness": 45,
+    "consistency": 91,
+    "bigGame": 90,
+    "leadership": 72,
+    "injuryProneness": 17,
+    "traits": [
+      "门线反应"
+    ],
+    "clubs": [
+      "拜仁慕尼黑"
+    ],
+    "image": "assets/players/scout-GK-3.jpg"
+  },
+  {
+    "id": "scout-GK-4",
+    "name": "守门员候选 04",
+    "displayName": "守门员候选 04",
+    "nationality": "意大利",
+    "type": "传奇",
+    "peakYear": 2001,
+    "position": "GK",
+    "secondaryPositions": [],
+    "foot": "右",
+    "overall": 90,
+    "pace": 90,
+    "shooting": 65,
+    "passing": 88,
+    "dribbling": 90,
+    "defending": 46,
+    "physical": 92,
+    "stamina": 94,
+    "creativity": 90,
+    "offBall": 93,
+    "defensiveAwareness": 46,
+    "consistency": 93,
+    "bigGame": 92,
+    "leadership": 73,
+    "injuryProneness": 18,
+    "traits": [
+      "门线反应"
+    ],
+    "clubs": [
+      "曼城"
+    ],
+    "image": "assets/players/scout-GK-4.jpg"
+  },
+  {
+    "id": "scout-GK-5",
+    "name": "守门员候选 05",
+    "displayName": "守门员候选 05",
+    "nationality": "德国",
+    "type": "现役",
+    "peakYear": 2018,
+    "position": "GK",
+    "secondaryPositions": [],
+    "foot": "左",
+    "overall": 89,
+    "pace": 89,
+    "shooting": 66,
+    "passing": 87,
+    "dribbling": 89,
+    "defending": 47,
+    "physical": 91,
+    "stamina": 93,
+    "creativity": 89,
+    "offBall": 92,
+    "defensiveAwareness": 47,
+    "consistency": 92,
+    "bigGame": 91,
+    "leadership": 74,
+    "injuryProneness": 19,
+    "traits": [
+      "门线反应"
+    ],
+    "clubs": [
+      "AC米兰"
+    ],
+    "image": "assets/players/scout-GK-5.jpg"
+  },
+  {
+    "id": "scout-GK-6",
+    "name": "守门员候选 06",
+    "displayName": "守门员候选 06",
+    "nationality": "阿根廷",
+    "type": "现役",
+    "peakYear": 2017,
+    "position": "GK",
+    "secondaryPositions": [],
+    "foot": "右",
+    "overall": 88,
+    "pace": 88,
+    "shooting": 67,
+    "passing": 86,
+    "dribbling": 88,
+    "defending": 48,
+    "physical": 90,
+    "stamina": 92,
+    "creativity": 88,
+    "offBall": 91,
+    "defensiveAwareness": 43,
+    "consistency": 91,
+    "bigGame": 90,
+    "leadership": 75,
+    "injuryProneness": 20,
+    "traits": [
+      "门线反应"
+    ],
+    "clubs": [
+      "利物浦"
+    ],
+    "image": "assets/players/scout-GK-6.jpg"
+  },
+  {
+    "id": "scout-GK-7",
+    "name": "守门员候选 07",
+    "displayName": "守门员候选 07",
+    "nationality": "英格兰",
+    "type": "传奇",
+    "peakYear": 2004,
+    "position": "GK",
+    "secondaryPositions": [],
+    "foot": "右",
+    "overall": 89,
+    "pace": 89,
+    "shooting": 68,
+    "passing": 87,
+    "dribbling": 89,
+    "defending": 43,
+    "physical": 91,
+    "stamina": 93,
+    "creativity": 89,
+    "offBall": 92,
+    "defensiveAwareness": 44,
+    "consistency": 92,
+    "bigGame": 91,
+    "leadership": 76,
+    "injuryProneness": 21,
+    "traits": [
+      "门线反应"
+    ],
+    "clubs": [
+      "尤文图斯"
+    ],
+    "image": "assets/players/scout-GK-7.jpg"
+  },
+  {
+    "id": "scout-GK-8",
+    "name": "守门员候选 08",
+    "displayName": "守门员候选 08",
+    "nationality": "荷兰",
+    "type": "现役",
+    "peakYear": 2015,
+    "position": "GK",
+    "secondaryPositions": [],
+    "foot": "右",
+    "overall": 88,
+    "pace": 88,
+    "shooting": 62,
+    "passing": 86,
+    "dribbling": 88,
+    "defending": 44,
+    "physical": 90,
+    "stamina": 92,
+    "creativity": 88,
+    "offBall": 91,
+    "defensiveAwareness": 45,
+    "consistency": 91,
+    "bigGame": 90,
+    "leadership": 77,
+    "injuryProneness": 22,
+    "traits": [
+      "门线反应"
+    ],
+    "clubs": [
+      "阿贾克斯"
+    ],
+    "image": "assets/players/scout-GK-8.jpg"
+  },
+  {
+    "id": "scout-GK-9",
+    "name": "守门员候选 09",
+    "displayName": "守门员候选 09",
+    "nationality": "西班牙",
+    "type": "现役",
+    "peakYear": 2022,
+    "position": "GK",
+    "secondaryPositions": [],
+    "foot": "左",
+    "overall": 87,
+    "pace": 87,
+    "shooting": 63,
+    "passing": 85,
+    "dribbling": 87,
+    "defending": 45,
+    "physical": 89,
+    "stamina": 91,
+    "creativity": 87,
+    "offBall": 90,
+    "defensiveAwareness": 46,
+    "consistency": 90,
+    "bigGame": 89,
+    "leadership": 78,
+    "injuryProneness": 23,
+    "traits": [
+      "门线反应"
+    ],
+    "clubs": [
+      "皇家马德里"
+    ],
+    "image": "assets/players/scout-GK-9.jpg"
+  },
+  {
+    "id": "scout-GK-10",
+    "name": "守门员候选 10",
+    "displayName": "守门员候选 10",
+    "nationality": "巴西",
+    "type": "传奇",
+    "peakYear": 2007,
+    "position": "GK",
+    "secondaryPositions": [],
+    "foot": "右",
+    "overall": 89,
+    "pace": 89,
+    "shooting": 64,
+    "passing": 87,
+    "dribbling": 89,
+    "defending": 46,
+    "physical": 91,
+    "stamina": 93,
+    "creativity": 89,
+    "offBall": 92,
+    "defensiveAwareness": 47,
+    "consistency": 92,
+    "bigGame": 91,
+    "leadership": 79,
+    "injuryProneness": 24,
+    "traits": [
+      "门线反应"
+    ],
+    "clubs": [
+      "巴塞罗那"
+    ],
+    "image": "assets/players/scout-GK-10.jpg"
+  },
+  {
+    "id": "scout-GK-11",
+    "name": "守门员候选 11",
+    "displayName": "守门员候选 11",
+    "nationality": "法国",
+    "type": "现役",
+    "peakYear": 2020,
+    "position": "GK",
+    "secondaryPositions": [],
+    "foot": "右",
+    "overall": 88,
+    "pace": 88,
+    "shooting": 65,
+    "passing": 86,
+    "dribbling": 88,
+    "defending": 47,
+    "physical": 90,
+    "stamina": 92,
+    "creativity": 88,
+    "offBall": 91,
+    "defensiveAwareness": 43,
+    "consistency": 91,
+    "bigGame": 90,
+    "leadership": 80,
+    "injuryProneness": 25,
+    "traits": [
+      "门线反应"
+    ],
+    "clubs": [
+      "拜仁慕尼黑"
+    ],
+    "image": "assets/players/scout-GK-11.jpg"
+  },
+  {
+    "id": "scout-DEF-1",
+    "name": "后卫候选 01",
+    "displayName": "后卫候选 01",
+    "nationality": "西班牙",
+    "type": "传奇",
+    "peakYear": 1998,
+    "position": "CB",
+    "secondaryPositions": [
+      "RB"
+    ],
+    "foot": "左",
+    "overall": 90,
+    "pace": 90,
+    "shooting": 62,
+    "passing": 88,
+    "dribbling": 90,
+    "defending": 88,
+    "physical": 92,
+    "stamina": 94,
+    "creativity": 90,
+    "offBall": 93,
+    "defensiveAwareness": 88,
+    "consistency": 93,
+    "bigGame": 92,
+    "leadership": 70,
+    "injuryProneness": 15,
+    "traits": [
+      "防守阅读"
+    ],
+    "clubs": [
+      "皇家马德里"
+    ],
+    "image": "assets/players/scout-DEF-1.jpg"
+  },
+  {
+    "id": "scout-DEF-2",
+    "name": "后卫候选 02",
+    "displayName": "后卫候选 02",
+    "nationality": "巴西",
+    "type": "现役",
+    "peakYear": 2021,
+    "position": "RB",
+    "secondaryPositions": [
+      "LB"
+    ],
+    "foot": "右",
+    "overall": 89,
+    "pace": 89,
+    "shooting": 63,
+    "passing": 87,
+    "dribbling": 89,
+    "defending": 89,
+    "physical": 91,
+    "stamina": 93,
+    "creativity": 89,
+    "offBall": 92,
+    "defensiveAwareness": 89,
+    "consistency": 92,
+    "bigGame": 91,
+    "leadership": 71,
+    "injuryProneness": 16,
+    "traits": [
+      "防守阅读"
+    ],
+    "clubs": [
+      "巴塞罗那"
+    ],
+    "image": "assets/players/scout-DEF-2.jpg"
+  },
+  {
+    "id": "scout-DEF-3",
+    "name": "后卫候选 03",
+    "displayName": "后卫候选 03",
+    "nationality": "法国",
+    "type": "现役",
+    "peakYear": 2020,
+    "position": "LB",
+    "secondaryPositions": [
+      "CB"
+    ],
+    "foot": "右",
+    "overall": 88,
+    "pace": 88,
+    "shooting": 64,
+    "passing": 86,
+    "dribbling": 88,
+    "defending": 90,
+    "physical": 90,
+    "stamina": 92,
+    "creativity": 88,
+    "offBall": 91,
+    "defensiveAwareness": 90,
+    "consistency": 91,
+    "bigGame": 90,
+    "leadership": 72,
+    "injuryProneness": 17,
+    "traits": [
+      "防守阅读"
+    ],
+    "clubs": [
+      "拜仁慕尼黑"
+    ],
+    "image": "assets/players/scout-DEF-3.jpg"
+  },
+  {
+    "id": "scout-DEF-4",
+    "name": "后卫候选 04",
+    "displayName": "后卫候选 04",
+    "nationality": "意大利",
+    "type": "传奇",
+    "peakYear": 2001,
+    "position": "CB",
+    "secondaryPositions": [
+      "CB"
+    ],
+    "foot": "右",
+    "overall": 90,
+    "pace": 90,
+    "shooting": 65,
+    "passing": 88,
+    "dribbling": 90,
+    "defending": 91,
+    "physical": 92,
+    "stamina": 94,
+    "creativity": 90,
+    "offBall": 93,
+    "defensiveAwareness": 91,
+    "consistency": 93,
+    "bigGame": 92,
+    "leadership": 73,
+    "injuryProneness": 18,
+    "traits": [
+      "防守阅读"
+    ],
+    "clubs": [
+      "曼城"
+    ],
+    "image": "assets/players/scout-DEF-4.jpg"
+  },
+  {
+    "id": "scout-DEF-5",
+    "name": "后卫候选 05",
+    "displayName": "后卫候选 05",
+    "nationality": "德国",
+    "type": "现役",
+    "peakYear": 2018,
+    "position": "CB",
+    "secondaryPositions": [
+      "RB"
+    ],
+    "foot": "左",
+    "overall": 89,
+    "pace": 89,
+    "shooting": 66,
+    "passing": 87,
+    "dribbling": 89,
+    "defending": 92,
+    "physical": 91,
+    "stamina": 93,
+    "creativity": 89,
+    "offBall": 92,
+    "defensiveAwareness": 92,
+    "consistency": 92,
+    "bigGame": 91,
+    "leadership": 74,
+    "injuryProneness": 19,
+    "traits": [
+      "防守阅读"
+    ],
+    "clubs": [
+      "AC米兰"
+    ],
+    "image": "assets/players/scout-DEF-5.jpg"
+  },
+  {
+    "id": "scout-DEF-6",
+    "name": "后卫候选 06",
+    "displayName": "后卫候选 06",
+    "nationality": "阿根廷",
+    "type": "现役",
+    "peakYear": 2017,
+    "position": "RB",
+    "secondaryPositions": [
+      "LB"
+    ],
+    "foot": "右",
+    "overall": 88,
+    "pace": 88,
+    "shooting": 67,
+    "passing": 86,
+    "dribbling": 88,
+    "defending": 93,
+    "physical": 90,
+    "stamina": 92,
+    "creativity": 88,
+    "offBall": 91,
+    "defensiveAwareness": 88,
+    "consistency": 91,
+    "bigGame": 90,
+    "leadership": 75,
+    "injuryProneness": 20,
+    "traits": [
+      "防守阅读"
+    ],
+    "clubs": [
+      "利物浦"
+    ],
+    "image": "assets/players/scout-DEF-6.jpg"
+  },
+  {
+    "id": "scout-DEF-7",
+    "name": "后卫候选 07",
+    "displayName": "后卫候选 07",
+    "nationality": "英格兰",
+    "type": "传奇",
+    "peakYear": 2004,
+    "position": "LB",
+    "secondaryPositions": [
+      "CB"
+    ],
+    "foot": "右",
+    "overall": 89,
+    "pace": 89,
+    "shooting": 68,
+    "passing": 87,
+    "dribbling": 89,
+    "defending": 88,
+    "physical": 91,
+    "stamina": 93,
+    "creativity": 89,
+    "offBall": 92,
+    "defensiveAwareness": 89,
+    "consistency": 92,
+    "bigGame": 91,
+    "leadership": 76,
+    "injuryProneness": 21,
+    "traits": [
+      "防守阅读"
+    ],
+    "clubs": [
+      "尤文图斯"
+    ],
+    "image": "assets/players/scout-DEF-7.jpg"
+  },
+  {
+    "id": "scout-DEF-8",
+    "name": "后卫候选 08",
+    "displayName": "后卫候选 08",
+    "nationality": "荷兰",
+    "type": "现役",
+    "peakYear": 2015,
+    "position": "CB",
+    "secondaryPositions": [
+      "CB"
+    ],
+    "foot": "右",
+    "overall": 88,
+    "pace": 88,
+    "shooting": 62,
+    "passing": 86,
+    "dribbling": 88,
+    "defending": 89,
+    "physical": 90,
+    "stamina": 92,
+    "creativity": 88,
+    "offBall": 91,
+    "defensiveAwareness": 90,
+    "consistency": 91,
+    "bigGame": 90,
+    "leadership": 77,
+    "injuryProneness": 22,
+    "traits": [
+      "防守阅读"
+    ],
+    "clubs": [
+      "阿贾克斯"
+    ],
+    "image": "assets/players/scout-DEF-8.jpg"
+  },
+  {
+    "id": "scout-DEF-9",
+    "name": "后卫候选 09",
+    "displayName": "后卫候选 09",
+    "nationality": "西班牙",
+    "type": "现役",
+    "peakYear": 2022,
+    "position": "CB",
+    "secondaryPositions": [
+      "RB"
+    ],
+    "foot": "左",
+    "overall": 87,
+    "pace": 87,
+    "shooting": 63,
+    "passing": 85,
+    "dribbling": 87,
+    "defending": 90,
+    "physical": 89,
+    "stamina": 91,
+    "creativity": 87,
+    "offBall": 90,
+    "defensiveAwareness": 91,
+    "consistency": 90,
+    "bigGame": 89,
+    "leadership": 78,
+    "injuryProneness": 23,
+    "traits": [
+      "防守阅读"
+    ],
+    "clubs": [
+      "皇家马德里"
+    ],
+    "image": "assets/players/scout-DEF-9.jpg"
+  },
+  {
+    "id": "scout-DEF-10",
+    "name": "后卫候选 10",
+    "displayName": "后卫候选 10",
+    "nationality": "巴西",
+    "type": "传奇",
+    "peakYear": 2007,
+    "position": "RB",
+    "secondaryPositions": [
+      "LB"
+    ],
+    "foot": "右",
+    "overall": 89,
+    "pace": 89,
+    "shooting": 64,
+    "passing": 87,
+    "dribbling": 89,
+    "defending": 91,
+    "physical": 91,
+    "stamina": 93,
+    "creativity": 89,
+    "offBall": 92,
+    "defensiveAwareness": 92,
+    "consistency": 92,
+    "bigGame": 91,
+    "leadership": 79,
+    "injuryProneness": 24,
+    "traits": [
+      "防守阅读"
+    ],
+    "clubs": [
+      "巴塞罗那"
+    ],
+    "image": "assets/players/scout-DEF-10.jpg"
+  },
+  {
+    "id": "scout-DEF-11",
+    "name": "后卫候选 11",
+    "displayName": "后卫候选 11",
+    "nationality": "法国",
+    "type": "现役",
+    "peakYear": 2020,
+    "position": "LB",
+    "secondaryPositions": [
+      "CB"
+    ],
+    "foot": "右",
+    "overall": 88,
+    "pace": 88,
+    "shooting": 65,
+    "passing": 86,
+    "dribbling": 88,
+    "defending": 92,
+    "physical": 90,
+    "stamina": 92,
+    "creativity": 88,
+    "offBall": 91,
+    "defensiveAwareness": 88,
+    "consistency": 91,
+    "bigGame": 90,
+    "leadership": 80,
+    "injuryProneness": 25,
+    "traits": [
+      "防守阅读"
+    ],
+    "clubs": [
+      "拜仁慕尼黑"
+    ],
+    "image": "assets/players/scout-DEF-11.jpg"
+  },
+  {
+    "id": "scout-DEF-12",
+    "name": "后卫候选 12",
+    "displayName": "后卫候选 12",
+    "nationality": "意大利",
+    "type": "现役",
+    "peakYear": 2019,
+    "position": "CB",
+    "secondaryPositions": [
+      "CB"
+    ],
+    "foot": "右",
+    "overall": 87,
+    "pace": 87,
+    "shooting": 66,
+    "passing": 85,
+    "dribbling": 87,
+    "defending": 93,
+    "physical": 89,
+    "stamina": 91,
+    "creativity": 87,
+    "offBall": 90,
+    "defensiveAwareness": 89,
+    "consistency": 90,
+    "bigGame": 89,
+    "leadership": 81,
+    "injuryProneness": 26,
+    "traits": [
+      "防守阅读"
+    ],
+    "clubs": [
+      "曼城"
+    ],
+    "image": "assets/players/scout-DEF-12.jpg"
+  },
+  {
+    "id": "scout-DEF-13",
+    "name": "后卫候选 13",
+    "displayName": "后卫候选 13",
+    "nationality": "德国",
+    "type": "传奇",
+    "peakYear": 2010,
+    "position": "CB",
+    "secondaryPositions": [
+      "RB"
+    ],
+    "foot": "左",
+    "overall": 88,
+    "pace": 88,
+    "shooting": 67,
+    "passing": 86,
+    "dribbling": 88,
+    "defending": 88,
+    "physical": 90,
+    "stamina": 92,
+    "creativity": 88,
+    "offBall": 91,
+    "defensiveAwareness": 90,
+    "consistency": 91,
+    "bigGame": 90,
+    "leadership": 82,
+    "injuryProneness": 27,
+    "traits": [
+      "防守阅读"
+    ],
+    "clubs": [
+      "AC米兰"
+    ],
+    "image": "assets/players/scout-DEF-13.jpg"
+  },
+  {
+    "id": "scout-DEF-14",
+    "name": "后卫候选 14",
+    "displayName": "后卫候选 14",
+    "nationality": "阿根廷",
+    "type": "现役",
+    "peakYear": 2017,
+    "position": "RB",
+    "secondaryPositions": [
+      "LB"
+    ],
+    "foot": "右",
+    "overall": 87,
+    "pace": 87,
+    "shooting": 68,
+    "passing": 85,
+    "dribbling": 87,
+    "defending": 89,
+    "physical": 89,
+    "stamina": 91,
+    "creativity": 87,
+    "offBall": 90,
+    "defensiveAwareness": 91,
+    "consistency": 90,
+    "bigGame": 89,
+    "leadership": 83,
+    "injuryProneness": 28,
+    "traits": [
+      "防守阅读"
+    ],
+    "clubs": [
+      "利物浦"
+    ],
+    "image": "assets/players/scout-DEF-14.jpg"
+  },
+  {
+    "id": "scout-DEF-15",
+    "name": "后卫候选 15",
+    "displayName": "后卫候选 15",
+    "nationality": "英格兰",
+    "type": "现役",
+    "peakYear": 2016,
+    "position": "LB",
+    "secondaryPositions": [
+      "CB"
+    ],
+    "foot": "右",
+    "overall": 86,
+    "pace": 86,
+    "shooting": 62,
+    "passing": 84,
+    "dribbling": 86,
+    "defending": 90,
+    "physical": 88,
+    "stamina": 90,
+    "creativity": 86,
+    "offBall": 89,
+    "defensiveAwareness": 92,
+    "consistency": 89,
+    "bigGame": 88,
+    "leadership": 84,
+    "injuryProneness": 29,
+    "traits": [
+      "防守阅读"
+    ],
+    "clubs": [
+      "尤文图斯"
+    ],
+    "image": "assets/players/scout-DEF-15.jpg"
+  },
+  {
+    "id": "scout-DEF-16",
+    "name": "后卫候选 16",
+    "displayName": "后卫候选 16",
+    "nationality": "荷兰",
+    "type": "传奇",
+    "peakYear": 2013,
+    "position": "CB",
+    "secondaryPositions": [
+      "CB"
+    ],
+    "foot": "右",
+    "overall": 88,
+    "pace": 88,
+    "shooting": 63,
+    "passing": 86,
+    "dribbling": 88,
+    "defending": 91,
+    "physical": 90,
+    "stamina": 92,
+    "creativity": 88,
+    "offBall": 91,
+    "defensiveAwareness": 88,
+    "consistency": 91,
+    "bigGame": 90,
+    "leadership": 85,
+    "injuryProneness": 30,
+    "traits": [
+      "防守阅读"
+    ],
+    "clubs": [
+      "阿贾克斯"
+    ],
+    "image": "assets/players/scout-DEF-16.jpg"
+  },
+  {
+    "id": "scout-DEF-17",
+    "name": "后卫候选 17",
+    "displayName": "后卫候选 17",
+    "nationality": "西班牙",
+    "type": "现役",
+    "peakYear": 2022,
+    "position": "CB",
+    "secondaryPositions": [
+      "RB"
+    ],
+    "foot": "左",
+    "overall": 87,
+    "pace": 87,
+    "shooting": 64,
+    "passing": 85,
+    "dribbling": 87,
+    "defending": 92,
+    "physical": 89,
+    "stamina": 91,
+    "creativity": 87,
+    "offBall": 90,
+    "defensiveAwareness": 89,
+    "consistency": 90,
+    "bigGame": 89,
+    "leadership": 86,
+    "injuryProneness": 31,
+    "traits": [
+      "防守阅读"
+    ],
+    "clubs": [
+      "皇家马德里"
+    ],
+    "image": "assets/players/scout-DEF-17.jpg"
+  },
+  {
+    "id": "scout-DEF-18",
+    "name": "后卫候选 18",
+    "displayName": "后卫候选 18",
+    "nationality": "巴西",
+    "type": "现役",
+    "peakYear": 2021,
+    "position": "RB",
+    "secondaryPositions": [
+      "LB"
+    ],
+    "foot": "右",
+    "overall": 86,
+    "pace": 86,
+    "shooting": 65,
+    "passing": 84,
+    "dribbling": 86,
+    "defending": 93,
+    "physical": 88,
+    "stamina": 90,
+    "creativity": 86,
+    "offBall": 89,
+    "defensiveAwareness": 90,
+    "consistency": 89,
+    "bigGame": 88,
+    "leadership": 87,
+    "injuryProneness": 32,
+    "traits": [
+      "防守阅读"
+    ],
+    "clubs": [
+      "巴塞罗那"
+    ],
+    "image": "assets/players/scout-DEF-18.jpg"
+  },
+  {
+    "id": "scout-DEF-19",
+    "name": "后卫候选 19",
+    "displayName": "后卫候选 19",
+    "nationality": "法国",
+    "type": "传奇",
+    "peakYear": 2016,
+    "position": "LB",
+    "secondaryPositions": [
+      "CB"
+    ],
+    "foot": "右",
+    "overall": 87,
+    "pace": 87,
+    "shooting": 66,
+    "passing": 85,
+    "dribbling": 87,
+    "defending": 88,
+    "physical": 89,
+    "stamina": 91,
+    "creativity": 87,
+    "offBall": 90,
+    "defensiveAwareness": 91,
+    "consistency": 90,
+    "bigGame": 89,
+    "leadership": 88,
+    "injuryProneness": 33,
+    "traits": [
+      "防守阅读"
+    ],
+    "clubs": [
+      "拜仁慕尼黑"
+    ],
+    "image": "assets/players/scout-DEF-19.jpg"
+  },
+  {
+    "id": "scout-DEF-20",
+    "name": "后卫候选 20",
+    "displayName": "后卫候选 20",
+    "nationality": "意大利",
+    "type": "现役",
+    "peakYear": 2019,
+    "position": "CB",
+    "secondaryPositions": [
+      "CB"
+    ],
+    "foot": "右",
+    "overall": 86,
+    "pace": 86,
+    "shooting": 67,
+    "passing": 84,
+    "dribbling": 86,
+    "defending": 89,
+    "physical": 88,
+    "stamina": 90,
+    "creativity": 86,
+    "offBall": 89,
+    "defensiveAwareness": 92,
+    "consistency": 89,
+    "bigGame": 88,
+    "leadership": 89,
+    "injuryProneness": 34,
+    "traits": [
+      "防守阅读"
+    ],
+    "clubs": [
+      "曼城"
+    ],
+    "image": "assets/players/scout-DEF-20.jpg"
+  },
+  {
+    "id": "scout-DEF-21",
+    "name": "后卫候选 21",
+    "displayName": "后卫候选 21",
+    "nationality": "德国",
+    "type": "现役",
+    "peakYear": 2018,
+    "position": "CB",
+    "secondaryPositions": [
+      "RB"
+    ],
+    "foot": "左",
+    "overall": 85,
+    "pace": 85,
+    "shooting": 68,
+    "passing": 83,
+    "dribbling": 85,
+    "defending": 90,
+    "physical": 87,
+    "stamina": 89,
+    "creativity": 85,
+    "offBall": 88,
+    "defensiveAwareness": 88,
+    "consistency": 88,
+    "bigGame": 87,
+    "leadership": 90,
+    "injuryProneness": 35,
+    "traits": [
+      "防守阅读"
+    ],
+    "clubs": [
+      "AC米兰"
+    ],
+    "image": "assets/players/scout-DEF-21.jpg"
+  },
+  {
+    "id": "scout-DEF-22",
+    "name": "后卫候选 22",
+    "displayName": "后卫候选 22",
+    "nationality": "阿根廷",
+    "type": "传奇",
+    "peakYear": 1999,
+    "position": "RB",
+    "secondaryPositions": [
+      "LB"
+    ],
+    "foot": "右",
+    "overall": 87,
+    "pace": 87,
+    "shooting": 62,
+    "passing": 85,
+    "dribbling": 87,
+    "defending": 91,
+    "physical": 89,
+    "stamina": 91,
+    "creativity": 87,
+    "offBall": 90,
+    "defensiveAwareness": 89,
+    "consistency": 90,
+    "bigGame": 89,
+    "leadership": 91,
+    "injuryProneness": 15,
+    "traits": [
+      "防守阅读"
+    ],
+    "clubs": [
+      "利物浦"
+    ],
+    "image": "assets/players/scout-DEF-22.jpg"
+  },
+  {
+    "id": "scout-DEF-23",
+    "name": "后卫候选 23",
+    "displayName": "后卫候选 23",
+    "nationality": "英格兰",
+    "type": "现役",
+    "peakYear": 2016,
+    "position": "LB",
+    "secondaryPositions": [
+      "CB"
+    ],
+    "foot": "右",
+    "overall": 86,
+    "pace": 86,
+    "shooting": 63,
+    "passing": 84,
+    "dribbling": 86,
+    "defending": 92,
+    "physical": 88,
+    "stamina": 90,
+    "creativity": 86,
+    "offBall": 89,
+    "defensiveAwareness": 90,
+    "consistency": 89,
+    "bigGame": 88,
+    "leadership": 70,
+    "injuryProneness": 16,
+    "traits": [
+      "防守阅读"
+    ],
+    "clubs": [
+      "尤文图斯"
+    ],
+    "image": "assets/players/scout-DEF-23.jpg"
+  },
+  {
+    "id": "scout-DEF-24",
+    "name": "后卫候选 24",
+    "displayName": "后卫候选 24",
+    "nationality": "荷兰",
+    "type": "现役",
+    "peakYear": 2015,
+    "position": "CB",
+    "secondaryPositions": [
+      "CB"
+    ],
+    "foot": "右",
+    "overall": 85,
+    "pace": 85,
+    "shooting": 64,
+    "passing": 83,
+    "dribbling": 85,
+    "defending": 93,
+    "physical": 87,
+    "stamina": 89,
+    "creativity": 85,
+    "offBall": 88,
+    "defensiveAwareness": 91,
+    "consistency": 88,
+    "bigGame": 87,
+    "leadership": 71,
+    "injuryProneness": 17,
+    "traits": [
+      "防守阅读"
+    ],
+    "clubs": [
+      "阿贾克斯"
+    ],
+    "image": "assets/players/scout-DEF-24.jpg"
+  },
+  {
+    "id": "scout-DEF-25",
+    "name": "后卫候选 25",
+    "displayName": "后卫候选 25",
+    "nationality": "西班牙",
+    "type": "传奇",
+    "peakYear": 2002,
+    "position": "CB",
+    "secondaryPositions": [
+      "RB"
+    ],
+    "foot": "左",
+    "overall": 86,
+    "pace": 86,
+    "shooting": 65,
+    "passing": 84,
+    "dribbling": 86,
+    "defending": 88,
+    "physical": 88,
+    "stamina": 90,
+    "creativity": 86,
+    "offBall": 89,
+    "defensiveAwareness": 92,
+    "consistency": 89,
+    "bigGame": 88,
+    "leadership": 72,
+    "injuryProneness": 18,
+    "traits": [
+      "防守阅读"
+    ],
+    "clubs": [
+      "皇家马德里"
+    ],
+    "image": "assets/players/scout-DEF-25.jpg"
+  },
+  {
+    "id": "scout-DEF-26",
+    "name": "后卫候选 26",
+    "displayName": "后卫候选 26",
+    "nationality": "巴西",
+    "type": "现役",
+    "peakYear": 2021,
+    "position": "RB",
+    "secondaryPositions": [
+      "LB"
+    ],
+    "foot": "右",
+    "overall": 85,
+    "pace": 85,
+    "shooting": 66,
+    "passing": 83,
+    "dribbling": 85,
+    "defending": 89,
+    "physical": 87,
+    "stamina": 89,
+    "creativity": 85,
+    "offBall": 88,
+    "defensiveAwareness": 88,
+    "consistency": 88,
+    "bigGame": 87,
+    "leadership": 73,
+    "injuryProneness": 19,
+    "traits": [
+      "防守阅读"
+    ],
+    "clubs": [
+      "巴塞罗那"
+    ],
+    "image": "assets/players/scout-DEF-26.jpg"
+  },
+  {
+    "id": "scout-DEF-27",
+    "name": "后卫候选 27",
+    "displayName": "后卫候选 27",
+    "nationality": "法国",
+    "type": "现役",
+    "peakYear": 2020,
+    "position": "LB",
+    "secondaryPositions": [
+      "CB"
+    ],
+    "foot": "右",
+    "overall": 84,
+    "pace": 84,
+    "shooting": 67,
+    "passing": 82,
+    "dribbling": 84,
+    "defending": 90,
+    "physical": 86,
+    "stamina": 88,
+    "creativity": 84,
+    "offBall": 87,
+    "defensiveAwareness": 89,
+    "consistency": 87,
+    "bigGame": 86,
+    "leadership": 74,
+    "injuryProneness": 20,
+    "traits": [
+      "防守阅读"
+    ],
+    "clubs": [
+      "拜仁慕尼黑"
+    ],
+    "image": "assets/players/scout-DEF-27.jpg"
+  },
+  {
+    "id": "scout-DEF-28",
+    "name": "后卫候选 28",
+    "displayName": "后卫候选 28",
+    "nationality": "意大利",
+    "type": "传奇",
+    "peakYear": 2005,
+    "position": "CB",
+    "secondaryPositions": [
+      "CB"
+    ],
+    "foot": "右",
+    "overall": 86,
+    "pace": 86,
+    "shooting": 68,
+    "passing": 84,
+    "dribbling": 86,
+    "defending": 91,
+    "physical": 88,
+    "stamina": 90,
+    "creativity": 86,
+    "offBall": 89,
+    "defensiveAwareness": 90,
+    "consistency": 89,
+    "bigGame": 88,
+    "leadership": 75,
+    "injuryProneness": 21,
+    "traits": [
+      "防守阅读"
+    ],
+    "clubs": [
+      "曼城"
+    ],
+    "image": "assets/players/scout-DEF-28.jpg"
+  },
+  {
+    "id": "scout-DEF-29",
+    "name": "后卫候选 29",
+    "displayName": "后卫候选 29",
+    "nationality": "德国",
+    "type": "现役",
+    "peakYear": 2018,
+    "position": "CB",
+    "secondaryPositions": [
+      "RB"
+    ],
+    "foot": "左",
+    "overall": 85,
+    "pace": 85,
+    "shooting": 62,
+    "passing": 83,
+    "dribbling": 85,
+    "defending": 92,
+    "physical": 87,
+    "stamina": 89,
+    "creativity": 85,
+    "offBall": 88,
+    "defensiveAwareness": 91,
+    "consistency": 88,
+    "bigGame": 87,
+    "leadership": 76,
+    "injuryProneness": 22,
+    "traits": [
+      "防守阅读"
+    ],
+    "clubs": [
+      "AC米兰"
+    ],
+    "image": "assets/players/scout-DEF-29.jpg"
+  },
+  {
+    "id": "scout-DEF-30",
+    "name": "后卫候选 30",
+    "displayName": "后卫候选 30",
+    "nationality": "阿根廷",
+    "type": "现役",
+    "peakYear": 2017,
+    "position": "RB",
+    "secondaryPositions": [
+      "LB"
+    ],
+    "foot": "右",
+    "overall": 84,
+    "pace": 84,
+    "shooting": 63,
+    "passing": 82,
+    "dribbling": 84,
+    "defending": 93,
+    "physical": 86,
+    "stamina": 88,
+    "creativity": 84,
+    "offBall": 87,
+    "defensiveAwareness": 92,
+    "consistency": 87,
+    "bigGame": 86,
+    "leadership": 77,
+    "injuryProneness": 23,
+    "traits": [
+      "防守阅读"
+    ],
+    "clubs": [
+      "利物浦"
+    ],
+    "image": "assets/players/scout-DEF-30.jpg"
+  },
+  {
+    "id": "scout-DEF-31",
+    "name": "后卫候选 31",
+    "displayName": "后卫候选 31",
+    "nationality": "英格兰",
+    "type": "传奇",
+    "peakYear": 2008,
+    "position": "LB",
+    "secondaryPositions": [
+      "CB"
+    ],
+    "foot": "右",
+    "overall": 85,
+    "pace": 85,
+    "shooting": 64,
+    "passing": 83,
+    "dribbling": 85,
+    "defending": 88,
+    "physical": 87,
+    "stamina": 89,
+    "creativity": 85,
+    "offBall": 88,
+    "defensiveAwareness": 88,
+    "consistency": 88,
+    "bigGame": 87,
+    "leadership": 78,
+    "injuryProneness": 24,
+    "traits": [
+      "防守阅读"
+    ],
+    "clubs": [
+      "尤文图斯"
+    ],
+    "image": "assets/players/scout-DEF-31.jpg"
+  },
+  {
+    "id": "scout-DEF-32",
+    "name": "后卫候选 32",
+    "displayName": "后卫候选 32",
+    "nationality": "荷兰",
+    "type": "现役",
+    "peakYear": 2015,
+    "position": "CB",
+    "secondaryPositions": [
+      "CB"
+    ],
+    "foot": "右",
+    "overall": 84,
+    "pace": 84,
+    "shooting": 65,
+    "passing": 82,
+    "dribbling": 84,
+    "defending": 89,
+    "physical": 86,
+    "stamina": 88,
+    "creativity": 84,
+    "offBall": 87,
+    "defensiveAwareness": 89,
+    "consistency": 87,
+    "bigGame": 86,
+    "leadership": 79,
+    "injuryProneness": 25,
+    "traits": [
+      "防守阅读"
+    ],
+    "clubs": [
+      "阿贾克斯"
+    ],
+    "image": "assets/players/scout-DEF-32.jpg"
+  },
+  {
+    "id": "scout-DEF-33",
+    "name": "后卫候选 33",
+    "displayName": "后卫候选 33",
+    "nationality": "西班牙",
+    "type": "现役",
+    "peakYear": 2022,
+    "position": "CB",
+    "secondaryPositions": [
+      "RB"
+    ],
+    "foot": "左",
+    "overall": 83,
+    "pace": 83,
+    "shooting": 66,
+    "passing": 81,
+    "dribbling": 83,
+    "defending": 90,
+    "physical": 85,
+    "stamina": 87,
+    "creativity": 83,
+    "offBall": 86,
+    "defensiveAwareness": 90,
+    "consistency": 86,
+    "bigGame": 85,
+    "leadership": 80,
+    "injuryProneness": 26,
+    "traits": [
+      "防守阅读"
+    ],
+    "clubs": [
+      "皇家马德里"
+    ],
+    "image": "assets/players/scout-DEF-33.jpg"
+  },
+  {
+    "id": "scout-DEF-34",
+    "name": "后卫候选 34",
+    "displayName": "后卫候选 34",
+    "nationality": "巴西",
+    "type": "传奇",
+    "peakYear": 2011,
+    "position": "RB",
+    "secondaryPositions": [
+      "LB"
+    ],
+    "foot": "右",
+    "overall": 85,
+    "pace": 85,
+    "shooting": 67,
+    "passing": 83,
+    "dribbling": 85,
+    "defending": 91,
+    "physical": 87,
+    "stamina": 89,
+    "creativity": 85,
+    "offBall": 88,
+    "defensiveAwareness": 91,
+    "consistency": 88,
+    "bigGame": 87,
+    "leadership": 81,
+    "injuryProneness": 27,
+    "traits": [
+      "防守阅读"
+    ],
+    "clubs": [
+      "巴塞罗那"
+    ],
+    "image": "assets/players/scout-DEF-34.jpg"
+  },
+  {
+    "id": "scout-DEF-35",
+    "name": "后卫候选 35",
+    "displayName": "后卫候选 35",
+    "nationality": "法国",
+    "type": "现役",
+    "peakYear": 2020,
+    "position": "LB",
+    "secondaryPositions": [
+      "CB"
+    ],
+    "foot": "右",
+    "overall": 84,
+    "pace": 84,
+    "shooting": 68,
+    "passing": 82,
+    "dribbling": 84,
+    "defending": 92,
+    "physical": 86,
+    "stamina": 88,
+    "creativity": 84,
+    "offBall": 87,
+    "defensiveAwareness": 92,
+    "consistency": 87,
+    "bigGame": 86,
+    "leadership": 82,
+    "injuryProneness": 28,
+    "traits": [
+      "防守阅读"
+    ],
+    "clubs": [
+      "拜仁慕尼黑"
+    ],
+    "image": "assets/players/scout-DEF-35.jpg"
+  },
+  {
+    "id": "scout-DEF-36",
+    "name": "后卫候选 36",
+    "displayName": "后卫候选 36",
+    "nationality": "意大利",
+    "type": "现役",
+    "peakYear": 2019,
+    "position": "CB",
+    "secondaryPositions": [
+      "CB"
+    ],
+    "foot": "右",
+    "overall": 83,
+    "pace": 83,
+    "shooting": 62,
+    "passing": 81,
+    "dribbling": 83,
+    "defending": 93,
+    "physical": 85,
+    "stamina": 87,
+    "creativity": 83,
+    "offBall": 86,
+    "defensiveAwareness": 88,
+    "consistency": 86,
+    "bigGame": 85,
+    "leadership": 83,
+    "injuryProneness": 29,
+    "traits": [
+      "防守阅读"
+    ],
+    "clubs": [
+      "曼城"
+    ],
+    "image": "assets/players/scout-DEF-36.jpg"
+  },
+  {
+    "id": "scout-DEF-37",
+    "name": "后卫候选 37",
+    "displayName": "后卫候选 37",
+    "nationality": "德国",
+    "type": "传奇",
+    "peakYear": 2014,
+    "position": "CB",
+    "secondaryPositions": [
+      "RB"
+    ],
+    "foot": "左",
+    "overall": 84,
+    "pace": 84,
+    "shooting": 63,
+    "passing": 82,
+    "dribbling": 84,
+    "defending": 88,
+    "physical": 86,
+    "stamina": 88,
+    "creativity": 84,
+    "offBall": 87,
+    "defensiveAwareness": 89,
+    "consistency": 87,
+    "bigGame": 86,
+    "leadership": 84,
+    "injuryProneness": 30,
+    "traits": [
+      "防守阅读"
+    ],
+    "clubs": [
+      "AC米兰"
+    ],
+    "image": "assets/players/scout-DEF-37.jpg"
+  },
+  {
+    "id": "scout-DEF-38",
+    "name": "后卫候选 38",
+    "displayName": "后卫候选 38",
+    "nationality": "阿根廷",
+    "type": "现役",
+    "peakYear": 2017,
+    "position": "RB",
+    "secondaryPositions": [
+      "LB"
+    ],
+    "foot": "右",
+    "overall": 83,
+    "pace": 83,
+    "shooting": 64,
+    "passing": 81,
+    "dribbling": 83,
+    "defending": 89,
+    "physical": 85,
+    "stamina": 87,
+    "creativity": 83,
+    "offBall": 86,
+    "defensiveAwareness": 90,
+    "consistency": 86,
+    "bigGame": 85,
+    "leadership": 85,
+    "injuryProneness": 31,
+    "traits": [
+      "防守阅读"
+    ],
+    "clubs": [
+      "利物浦"
+    ],
+    "image": "assets/players/scout-DEF-38.jpg"
+  },
+  {
+    "id": "scout-DEF-39",
+    "name": "后卫候选 39",
+    "displayName": "后卫候选 39",
+    "nationality": "英格兰",
+    "type": "现役",
+    "peakYear": 2016,
+    "position": "LB",
+    "secondaryPositions": [
+      "CB"
+    ],
+    "foot": "右",
+    "overall": 82,
+    "pace": 82,
+    "shooting": 65,
+    "passing": 80,
+    "dribbling": 82,
+    "defending": 90,
+    "physical": 84,
+    "stamina": 86,
+    "creativity": 82,
+    "offBall": 85,
+    "defensiveAwareness": 91,
+    "consistency": 85,
+    "bigGame": 84,
+    "leadership": 86,
+    "injuryProneness": 32,
+    "traits": [
+      "防守阅读"
+    ],
+    "clubs": [
+      "尤文图斯"
+    ],
+    "image": "assets/players/scout-DEF-39.jpg"
+  },
+  {
+    "id": "scout-DEF-40",
+    "name": "后卫候选 40",
+    "displayName": "后卫候选 40",
+    "nationality": "荷兰",
+    "type": "传奇",
+    "peakYear": 2017,
+    "position": "CB",
+    "secondaryPositions": [
+      "CB"
+    ],
+    "foot": "右",
+    "overall": 84,
+    "pace": 84,
+    "shooting": 66,
+    "passing": 82,
+    "dribbling": 84,
+    "defending": 91,
+    "physical": 86,
+    "stamina": 88,
+    "creativity": 84,
+    "offBall": 87,
+    "defensiveAwareness": 92,
+    "consistency": 87,
+    "bigGame": 86,
+    "leadership": 87,
+    "injuryProneness": 33,
+    "traits": [
+      "防守阅读"
+    ],
+    "clubs": [
+      "阿贾克斯"
+    ],
+    "image": "assets/players/scout-DEF-40.jpg"
+  },
+  {
+    "id": "scout-MID-1",
+    "name": "中场候选 01",
+    "displayName": "中场候选 01",
+    "nationality": "西班牙",
+    "type": "传奇",
+    "peakYear": 1998,
+    "position": "CM",
+    "secondaryPositions": [
+      "DM"
+    ],
+    "foot": "左",
+    "overall": 90,
+    "pace": 90,
+    "shooting": 78,
+    "passing": 95,
+    "dribbling": 93,
+    "defending": 75,
+    "physical": 92,
+    "stamina": 94,
+    "creativity": 96,
+    "offBall": 93,
+    "defensiveAwareness": 75,
+    "consistency": 93,
+    "bigGame": 92,
+    "leadership": 70,
+    "injuryProneness": 15,
+    "traits": [
+      "组织视野"
+    ],
+    "clubs": [
+      "皇家马德里"
+    ],
+    "image": "assets/players/scout-MID-1.jpg"
+  },
+  {
+    "id": "scout-MID-2",
+    "name": "中场候选 02",
+    "displayName": "中场候选 02",
+    "nationality": "巴西",
+    "type": "现役",
+    "peakYear": 2021,
+    "position": "DM",
+    "secondaryPositions": [
+      "AM"
+    ],
+    "foot": "右",
+    "overall": 89,
+    "pace": 89,
+    "shooting": 79,
+    "passing": 94,
+    "dribbling": 92,
+    "defending": 76,
+    "physical": 91,
+    "stamina": 93,
+    "creativity": 95,
+    "offBall": 92,
+    "defensiveAwareness": 76,
+    "consistency": 92,
+    "bigGame": 91,
+    "leadership": 71,
+    "injuryProneness": 16,
+    "traits": [
+      "组织视野"
+    ],
+    "clubs": [
+      "巴塞罗那"
+    ],
+    "image": "assets/players/scout-MID-2.jpg"
+  },
+  {
+    "id": "scout-MID-3",
+    "name": "中场候选 03",
+    "displayName": "中场候选 03",
+    "nationality": "法国",
+    "type": "现役",
+    "peakYear": 2020,
+    "position": "AM",
+    "secondaryPositions": [
+      "CM"
+    ],
+    "foot": "右",
+    "overall": 88,
+    "pace": 88,
+    "shooting": 80,
+    "passing": 93,
+    "dribbling": 91,
+    "defending": 77,
+    "physical": 90,
+    "stamina": 92,
+    "creativity": 94,
+    "offBall": 91,
+    "defensiveAwareness": 77,
+    "consistency": 91,
+    "bigGame": 90,
+    "leadership": 72,
+    "injuryProneness": 17,
+    "traits": [
+      "组织视野"
+    ],
+    "clubs": [
+      "拜仁慕尼黑"
+    ],
+    "image": "assets/players/scout-MID-3.jpg"
+  },
+  {
+    "id": "scout-MID-4",
+    "name": "中场候选 04",
+    "displayName": "中场候选 04",
+    "nationality": "意大利",
+    "type": "传奇",
+    "peakYear": 2001,
+    "position": "CM",
+    "secondaryPositions": [
+      "RM"
+    ],
+    "foot": "右",
+    "overall": 90,
+    "pace": 90,
+    "shooting": 81,
+    "passing": 95,
+    "dribbling": 93,
+    "defending": 78,
+    "physical": 92,
+    "stamina": 94,
+    "creativity": 96,
+    "offBall": 93,
+    "defensiveAwareness": 78,
+    "consistency": 93,
+    "bigGame": 92,
+    "leadership": 73,
+    "injuryProneness": 18,
+    "traits": [
+      "组织视野"
+    ],
+    "clubs": [
+      "曼城"
+    ],
+    "image": "assets/players/scout-MID-4.jpg"
+  },
+  {
+    "id": "scout-MID-5",
+    "name": "中场候选 05",
+    "displayName": "中场候选 05",
+    "nationality": "德国",
+    "type": "现役",
+    "peakYear": 2018,
+    "position": "RM",
+    "secondaryPositions": [
+      "CM"
+    ],
+    "foot": "左",
+    "overall": 89,
+    "pace": 89,
+    "shooting": 82,
+    "passing": 94,
+    "dribbling": 92,
+    "defending": 79,
+    "physical": 91,
+    "stamina": 93,
+    "creativity": 95,
+    "offBall": 92,
+    "defensiveAwareness": 79,
+    "consistency": 92,
+    "bigGame": 91,
+    "leadership": 74,
+    "injuryProneness": 19,
+    "traits": [
+      "组织视野"
+    ],
+    "clubs": [
+      "AC米兰"
+    ],
+    "image": "assets/players/scout-MID-5.jpg"
+  },
+  {
+    "id": "scout-MID-6",
+    "name": "中场候选 06",
+    "displayName": "中场候选 06",
+    "nationality": "阿根廷",
+    "type": "现役",
+    "peakYear": 2017,
+    "position": "CM",
+    "secondaryPositions": [
+      "DM"
+    ],
+    "foot": "右",
+    "overall": 88,
+    "pace": 88,
+    "shooting": 83,
+    "passing": 93,
+    "dribbling": 91,
+    "defending": 80,
+    "physical": 90,
+    "stamina": 92,
+    "creativity": 94,
+    "offBall": 91,
+    "defensiveAwareness": 75,
+    "consistency": 91,
+    "bigGame": 90,
+    "leadership": 75,
+    "injuryProneness": 20,
+    "traits": [
+      "组织视野"
+    ],
+    "clubs": [
+      "利物浦"
+    ],
+    "image": "assets/players/scout-MID-6.jpg"
+  },
+  {
+    "id": "scout-MID-7",
+    "name": "中场候选 07",
+    "displayName": "中场候选 07",
+    "nationality": "英格兰",
+    "type": "传奇",
+    "peakYear": 2004,
+    "position": "DM",
+    "secondaryPositions": [
+      "AM"
+    ],
+    "foot": "右",
+    "overall": 89,
+    "pace": 89,
+    "shooting": 84,
+    "passing": 94,
+    "dribbling": 92,
+    "defending": 75,
+    "physical": 91,
+    "stamina": 93,
+    "creativity": 95,
+    "offBall": 92,
+    "defensiveAwareness": 76,
+    "consistency": 92,
+    "bigGame": 91,
+    "leadership": 76,
+    "injuryProneness": 21,
+    "traits": [
+      "组织视野"
+    ],
+    "clubs": [
+      "尤文图斯"
+    ],
+    "image": "assets/players/scout-MID-7.jpg"
+  },
+  {
+    "id": "scout-MID-8",
+    "name": "中场候选 08",
+    "displayName": "中场候选 08",
+    "nationality": "荷兰",
+    "type": "现役",
+    "peakYear": 2015,
+    "position": "AM",
+    "secondaryPositions": [
+      "CM"
+    ],
+    "foot": "右",
+    "overall": 88,
+    "pace": 88,
+    "shooting": 78,
+    "passing": 93,
+    "dribbling": 91,
+    "defending": 76,
+    "physical": 90,
+    "stamina": 92,
+    "creativity": 94,
+    "offBall": 91,
+    "defensiveAwareness": 77,
+    "consistency": 91,
+    "bigGame": 90,
+    "leadership": 77,
+    "injuryProneness": 22,
+    "traits": [
+      "组织视野"
+    ],
+    "clubs": [
+      "阿贾克斯"
+    ],
+    "image": "assets/players/scout-MID-8.jpg"
+  },
+  {
+    "id": "scout-MID-9",
+    "name": "中场候选 09",
+    "displayName": "中场候选 09",
+    "nationality": "西班牙",
+    "type": "现役",
+    "peakYear": 2022,
+    "position": "CM",
+    "secondaryPositions": [
+      "RM"
+    ],
+    "foot": "左",
+    "overall": 87,
+    "pace": 87,
+    "shooting": 79,
+    "passing": 92,
+    "dribbling": 90,
+    "defending": 77,
+    "physical": 89,
+    "stamina": 91,
+    "creativity": 93,
+    "offBall": 90,
+    "defensiveAwareness": 78,
+    "consistency": 90,
+    "bigGame": 89,
+    "leadership": 78,
+    "injuryProneness": 23,
+    "traits": [
+      "组织视野"
+    ],
+    "clubs": [
+      "皇家马德里"
+    ],
+    "image": "assets/players/scout-MID-9.jpg"
+  },
+  {
+    "id": "scout-MID-10",
+    "name": "中场候选 10",
+    "displayName": "中场候选 10",
+    "nationality": "巴西",
+    "type": "传奇",
+    "peakYear": 2007,
+    "position": "RM",
+    "secondaryPositions": [
+      "CM"
+    ],
+    "foot": "右",
+    "overall": 89,
+    "pace": 89,
+    "shooting": 80,
+    "passing": 94,
+    "dribbling": 92,
+    "defending": 78,
+    "physical": 91,
+    "stamina": 93,
+    "creativity": 95,
+    "offBall": 92,
+    "defensiveAwareness": 79,
+    "consistency": 92,
+    "bigGame": 91,
+    "leadership": 79,
+    "injuryProneness": 24,
+    "traits": [
+      "组织视野"
+    ],
+    "clubs": [
+      "巴塞罗那"
+    ],
+    "image": "assets/players/scout-MID-10.jpg"
+  },
+  {
+    "id": "scout-MID-11",
+    "name": "中场候选 11",
+    "displayName": "中场候选 11",
+    "nationality": "法国",
+    "type": "现役",
+    "peakYear": 2020,
+    "position": "CM",
+    "secondaryPositions": [
+      "DM"
+    ],
+    "foot": "右",
+    "overall": 88,
+    "pace": 88,
+    "shooting": 81,
+    "passing": 93,
+    "dribbling": 91,
+    "defending": 79,
+    "physical": 90,
+    "stamina": 92,
+    "creativity": 94,
+    "offBall": 91,
+    "defensiveAwareness": 75,
+    "consistency": 91,
+    "bigGame": 90,
+    "leadership": 80,
+    "injuryProneness": 25,
+    "traits": [
+      "组织视野"
+    ],
+    "clubs": [
+      "拜仁慕尼黑"
+    ],
+    "image": "assets/players/scout-MID-11.jpg"
+  },
+  {
+    "id": "scout-MID-12",
+    "name": "中场候选 12",
+    "displayName": "中场候选 12",
+    "nationality": "意大利",
+    "type": "现役",
+    "peakYear": 2019,
+    "position": "DM",
+    "secondaryPositions": [
+      "AM"
+    ],
+    "foot": "右",
+    "overall": 87,
+    "pace": 87,
+    "shooting": 82,
+    "passing": 92,
+    "dribbling": 90,
+    "defending": 80,
+    "physical": 89,
+    "stamina": 91,
+    "creativity": 93,
+    "offBall": 90,
+    "defensiveAwareness": 76,
+    "consistency": 90,
+    "bigGame": 89,
+    "leadership": 81,
+    "injuryProneness": 26,
+    "traits": [
+      "组织视野"
+    ],
+    "clubs": [
+      "曼城"
+    ],
+    "image": "assets/players/scout-MID-12.jpg"
+  },
+  {
+    "id": "scout-MID-13",
+    "name": "中场候选 13",
+    "displayName": "中场候选 13",
+    "nationality": "德国",
+    "type": "传奇",
+    "peakYear": 2010,
+    "position": "AM",
+    "secondaryPositions": [
+      "CM"
+    ],
+    "foot": "左",
+    "overall": 88,
+    "pace": 88,
+    "shooting": 83,
+    "passing": 93,
+    "dribbling": 91,
+    "defending": 75,
+    "physical": 90,
+    "stamina": 92,
+    "creativity": 94,
+    "offBall": 91,
+    "defensiveAwareness": 77,
+    "consistency": 91,
+    "bigGame": 90,
+    "leadership": 82,
+    "injuryProneness": 27,
+    "traits": [
+      "组织视野"
+    ],
+    "clubs": [
+      "AC米兰"
+    ],
+    "image": "assets/players/scout-MID-13.jpg"
+  },
+  {
+    "id": "scout-MID-14",
+    "name": "中场候选 14",
+    "displayName": "中场候选 14",
+    "nationality": "阿根廷",
+    "type": "现役",
+    "peakYear": 2017,
+    "position": "CM",
+    "secondaryPositions": [
+      "RM"
+    ],
+    "foot": "右",
+    "overall": 87,
+    "pace": 87,
+    "shooting": 84,
+    "passing": 92,
+    "dribbling": 90,
+    "defending": 76,
+    "physical": 89,
+    "stamina": 91,
+    "creativity": 93,
+    "offBall": 90,
+    "defensiveAwareness": 78,
+    "consistency": 90,
+    "bigGame": 89,
+    "leadership": 83,
+    "injuryProneness": 28,
+    "traits": [
+      "组织视野"
+    ],
+    "clubs": [
+      "利物浦"
+    ],
+    "image": "assets/players/scout-MID-14.jpg"
+  },
+  {
+    "id": "scout-MID-15",
+    "name": "中场候选 15",
+    "displayName": "中场候选 15",
+    "nationality": "英格兰",
+    "type": "现役",
+    "peakYear": 2016,
+    "position": "RM",
+    "secondaryPositions": [
+      "CM"
+    ],
+    "foot": "右",
+    "overall": 86,
+    "pace": 86,
+    "shooting": 78,
+    "passing": 91,
+    "dribbling": 89,
+    "defending": 77,
+    "physical": 88,
+    "stamina": 90,
+    "creativity": 92,
+    "offBall": 89,
+    "defensiveAwareness": 79,
+    "consistency": 89,
+    "bigGame": 88,
+    "leadership": 84,
+    "injuryProneness": 29,
+    "traits": [
+      "组织视野"
+    ],
+    "clubs": [
+      "尤文图斯"
+    ],
+    "image": "assets/players/scout-MID-15.jpg"
+  },
+  {
+    "id": "scout-MID-16",
+    "name": "中场候选 16",
+    "displayName": "中场候选 16",
+    "nationality": "荷兰",
+    "type": "传奇",
+    "peakYear": 2013,
+    "position": "CM",
+    "secondaryPositions": [
+      "DM"
+    ],
+    "foot": "右",
+    "overall": 88,
+    "pace": 88,
+    "shooting": 79,
+    "passing": 93,
+    "dribbling": 91,
+    "defending": 78,
+    "physical": 90,
+    "stamina": 92,
+    "creativity": 94,
+    "offBall": 91,
+    "defensiveAwareness": 75,
+    "consistency": 91,
+    "bigGame": 90,
+    "leadership": 85,
+    "injuryProneness": 30,
+    "traits": [
+      "组织视野"
+    ],
+    "clubs": [
+      "阿贾克斯"
+    ],
+    "image": "assets/players/scout-MID-16.jpg"
+  },
+  {
+    "id": "scout-MID-17",
+    "name": "中场候选 17",
+    "displayName": "中场候选 17",
+    "nationality": "西班牙",
+    "type": "现役",
+    "peakYear": 2022,
+    "position": "DM",
+    "secondaryPositions": [
+      "AM"
+    ],
+    "foot": "左",
+    "overall": 87,
+    "pace": 87,
+    "shooting": 80,
+    "passing": 92,
+    "dribbling": 90,
+    "defending": 79,
+    "physical": 89,
+    "stamina": 91,
+    "creativity": 93,
+    "offBall": 90,
+    "defensiveAwareness": 76,
+    "consistency": 90,
+    "bigGame": 89,
+    "leadership": 86,
+    "injuryProneness": 31,
+    "traits": [
+      "组织视野"
+    ],
+    "clubs": [
+      "皇家马德里"
+    ],
+    "image": "assets/players/scout-MID-17.jpg"
+  },
+  {
+    "id": "scout-MID-18",
+    "name": "中场候选 18",
+    "displayName": "中场候选 18",
+    "nationality": "巴西",
+    "type": "现役",
+    "peakYear": 2021,
+    "position": "AM",
+    "secondaryPositions": [
+      "CM"
+    ],
+    "foot": "右",
+    "overall": 86,
+    "pace": 86,
+    "shooting": 81,
+    "passing": 91,
+    "dribbling": 89,
+    "defending": 80,
+    "physical": 88,
+    "stamina": 90,
+    "creativity": 92,
+    "offBall": 89,
+    "defensiveAwareness": 77,
+    "consistency": 89,
+    "bigGame": 88,
+    "leadership": 87,
+    "injuryProneness": 32,
+    "traits": [
+      "组织视野"
+    ],
+    "clubs": [
+      "巴塞罗那"
+    ],
+    "image": "assets/players/scout-MID-18.jpg"
+  },
+  {
+    "id": "scout-MID-19",
+    "name": "中场候选 19",
+    "displayName": "中场候选 19",
+    "nationality": "法国",
+    "type": "传奇",
+    "peakYear": 2016,
+    "position": "CM",
+    "secondaryPositions": [
+      "RM"
+    ],
+    "foot": "右",
+    "overall": 87,
+    "pace": 87,
+    "shooting": 82,
+    "passing": 92,
+    "dribbling": 90,
+    "defending": 75,
+    "physical": 89,
+    "stamina": 91,
+    "creativity": 93,
+    "offBall": 90,
+    "defensiveAwareness": 78,
+    "consistency": 90,
+    "bigGame": 89,
+    "leadership": 88,
+    "injuryProneness": 33,
+    "traits": [
+      "组织视野"
+    ],
+    "clubs": [
+      "拜仁慕尼黑"
+    ],
+    "image": "assets/players/scout-MID-19.jpg"
+  },
+  {
+    "id": "scout-MID-20",
+    "name": "中场候选 20",
+    "displayName": "中场候选 20",
+    "nationality": "意大利",
+    "type": "现役",
+    "peakYear": 2019,
+    "position": "RM",
+    "secondaryPositions": [
+      "CM"
+    ],
+    "foot": "右",
+    "overall": 86,
+    "pace": 86,
+    "shooting": 83,
+    "passing": 91,
+    "dribbling": 89,
+    "defending": 76,
+    "physical": 88,
+    "stamina": 90,
+    "creativity": 92,
+    "offBall": 89,
+    "defensiveAwareness": 79,
+    "consistency": 89,
+    "bigGame": 88,
+    "leadership": 89,
+    "injuryProneness": 34,
+    "traits": [
+      "组织视野"
+    ],
+    "clubs": [
+      "曼城"
+    ],
+    "image": "assets/players/scout-MID-20.jpg"
+  },
+  {
+    "id": "scout-MID-21",
+    "name": "中场候选 21",
+    "displayName": "中场候选 21",
+    "nationality": "德国",
+    "type": "现役",
+    "peakYear": 2018,
+    "position": "CM",
+    "secondaryPositions": [
+      "DM"
+    ],
+    "foot": "左",
+    "overall": 85,
+    "pace": 85,
+    "shooting": 84,
+    "passing": 90,
+    "dribbling": 88,
+    "defending": 77,
+    "physical": 87,
+    "stamina": 89,
+    "creativity": 91,
+    "offBall": 88,
+    "defensiveAwareness": 75,
+    "consistency": 88,
+    "bigGame": 87,
+    "leadership": 90,
+    "injuryProneness": 35,
+    "traits": [
+      "组织视野"
+    ],
+    "clubs": [
+      "AC米兰"
+    ],
+    "image": "assets/players/scout-MID-21.jpg"
+  },
+  {
+    "id": "scout-MID-22",
+    "name": "中场候选 22",
+    "displayName": "中场候选 22",
+    "nationality": "阿根廷",
+    "type": "传奇",
+    "peakYear": 1999,
+    "position": "DM",
+    "secondaryPositions": [
+      "AM"
+    ],
+    "foot": "右",
+    "overall": 87,
+    "pace": 87,
+    "shooting": 78,
+    "passing": 92,
+    "dribbling": 90,
+    "defending": 78,
+    "physical": 89,
+    "stamina": 91,
+    "creativity": 93,
+    "offBall": 90,
+    "defensiveAwareness": 76,
+    "consistency": 90,
+    "bigGame": 89,
+    "leadership": 91,
+    "injuryProneness": 15,
+    "traits": [
+      "组织视野"
+    ],
+    "clubs": [
+      "利物浦"
+    ],
+    "image": "assets/players/scout-MID-22.jpg"
+  },
+  {
+    "id": "scout-MID-23",
+    "name": "中场候选 23",
+    "displayName": "中场候选 23",
+    "nationality": "英格兰",
+    "type": "现役",
+    "peakYear": 2016,
+    "position": "AM",
+    "secondaryPositions": [
+      "CM"
+    ],
+    "foot": "右",
+    "overall": 86,
+    "pace": 86,
+    "shooting": 79,
+    "passing": 91,
+    "dribbling": 89,
+    "defending": 79,
+    "physical": 88,
+    "stamina": 90,
+    "creativity": 92,
+    "offBall": 89,
+    "defensiveAwareness": 77,
+    "consistency": 89,
+    "bigGame": 88,
+    "leadership": 70,
+    "injuryProneness": 16,
+    "traits": [
+      "组织视野"
+    ],
+    "clubs": [
+      "尤文图斯"
+    ],
+    "image": "assets/players/scout-MID-23.jpg"
+  },
+  {
+    "id": "scout-MID-24",
+    "name": "中场候选 24",
+    "displayName": "中场候选 24",
+    "nationality": "荷兰",
+    "type": "现役",
+    "peakYear": 2015,
+    "position": "CM",
+    "secondaryPositions": [
+      "RM"
+    ],
+    "foot": "右",
+    "overall": 85,
+    "pace": 85,
+    "shooting": 80,
+    "passing": 90,
+    "dribbling": 88,
+    "defending": 80,
+    "physical": 87,
+    "stamina": 89,
+    "creativity": 91,
+    "offBall": 88,
+    "defensiveAwareness": 78,
+    "consistency": 88,
+    "bigGame": 87,
+    "leadership": 71,
+    "injuryProneness": 17,
+    "traits": [
+      "组织视野"
+    ],
+    "clubs": [
+      "阿贾克斯"
+    ],
+    "image": "assets/players/scout-MID-24.jpg"
+  },
+  {
+    "id": "scout-MID-25",
+    "name": "中场候选 25",
+    "displayName": "中场候选 25",
+    "nationality": "西班牙",
+    "type": "传奇",
+    "peakYear": 2002,
+    "position": "RM",
+    "secondaryPositions": [
+      "CM"
+    ],
+    "foot": "左",
+    "overall": 86,
+    "pace": 86,
+    "shooting": 81,
+    "passing": 91,
+    "dribbling": 89,
+    "defending": 75,
+    "physical": 88,
+    "stamina": 90,
+    "creativity": 92,
+    "offBall": 89,
+    "defensiveAwareness": 79,
+    "consistency": 89,
+    "bigGame": 88,
+    "leadership": 72,
+    "injuryProneness": 18,
+    "traits": [
+      "组织视野"
+    ],
+    "clubs": [
+      "皇家马德里"
+    ],
+    "image": "assets/players/scout-MID-25.jpg"
+  },
+  {
+    "id": "scout-MID-26",
+    "name": "中场候选 26",
+    "displayName": "中场候选 26",
+    "nationality": "巴西",
+    "type": "现役",
+    "peakYear": 2021,
+    "position": "CM",
+    "secondaryPositions": [
+      "DM"
+    ],
+    "foot": "右",
+    "overall": 85,
+    "pace": 85,
+    "shooting": 82,
+    "passing": 90,
+    "dribbling": 88,
+    "defending": 76,
+    "physical": 87,
+    "stamina": 89,
+    "creativity": 91,
+    "offBall": 88,
+    "defensiveAwareness": 75,
+    "consistency": 88,
+    "bigGame": 87,
+    "leadership": 73,
+    "injuryProneness": 19,
+    "traits": [
+      "组织视野"
+    ],
+    "clubs": [
+      "巴塞罗那"
+    ],
+    "image": "assets/players/scout-MID-26.jpg"
+  },
+  {
+    "id": "scout-MID-27",
+    "name": "中场候选 27",
+    "displayName": "中场候选 27",
+    "nationality": "法国",
+    "type": "现役",
+    "peakYear": 2020,
+    "position": "DM",
+    "secondaryPositions": [
+      "AM"
+    ],
+    "foot": "右",
+    "overall": 84,
+    "pace": 84,
+    "shooting": 83,
+    "passing": 89,
+    "dribbling": 87,
+    "defending": 77,
+    "physical": 86,
+    "stamina": 88,
+    "creativity": 90,
+    "offBall": 87,
+    "defensiveAwareness": 76,
+    "consistency": 87,
+    "bigGame": 86,
+    "leadership": 74,
+    "injuryProneness": 20,
+    "traits": [
+      "组织视野"
+    ],
+    "clubs": [
+      "拜仁慕尼黑"
+    ],
+    "image": "assets/players/scout-MID-27.jpg"
+  },
+  {
+    "id": "scout-MID-28",
+    "name": "中场候选 28",
+    "displayName": "中场候选 28",
+    "nationality": "意大利",
+    "type": "传奇",
+    "peakYear": 2005,
+    "position": "AM",
+    "secondaryPositions": [
+      "CM"
+    ],
+    "foot": "右",
+    "overall": 86,
+    "pace": 86,
+    "shooting": 84,
+    "passing": 91,
+    "dribbling": 89,
+    "defending": 78,
+    "physical": 88,
+    "stamina": 90,
+    "creativity": 92,
+    "offBall": 89,
+    "defensiveAwareness": 77,
+    "consistency": 89,
+    "bigGame": 88,
+    "leadership": 75,
+    "injuryProneness": 21,
+    "traits": [
+      "组织视野"
+    ],
+    "clubs": [
+      "曼城"
+    ],
+    "image": "assets/players/scout-MID-28.jpg"
+  },
+  {
+    "id": "scout-MID-29",
+    "name": "中场候选 29",
+    "displayName": "中场候选 29",
+    "nationality": "德国",
+    "type": "现役",
+    "peakYear": 2018,
+    "position": "CM",
+    "secondaryPositions": [
+      "RM"
+    ],
+    "foot": "左",
+    "overall": 85,
+    "pace": 85,
+    "shooting": 78,
+    "passing": 90,
+    "dribbling": 88,
+    "defending": 79,
+    "physical": 87,
+    "stamina": 89,
+    "creativity": 91,
+    "offBall": 88,
+    "defensiveAwareness": 78,
+    "consistency": 88,
+    "bigGame": 87,
+    "leadership": 76,
+    "injuryProneness": 22,
+    "traits": [
+      "组织视野"
+    ],
+    "clubs": [
+      "AC米兰"
+    ],
+    "image": "assets/players/scout-MID-29.jpg"
+  },
+  {
+    "id": "scout-MID-30",
+    "name": "中场候选 30",
+    "displayName": "中场候选 30",
+    "nationality": "阿根廷",
+    "type": "现役",
+    "peakYear": 2017,
+    "position": "RM",
+    "secondaryPositions": [
+      "CM"
+    ],
+    "foot": "右",
+    "overall": 84,
+    "pace": 84,
+    "shooting": 79,
+    "passing": 89,
+    "dribbling": 87,
+    "defending": 80,
+    "physical": 86,
+    "stamina": 88,
+    "creativity": 90,
+    "offBall": 87,
+    "defensiveAwareness": 79,
+    "consistency": 87,
+    "bigGame": 86,
+    "leadership": 77,
+    "injuryProneness": 23,
+    "traits": [
+      "组织视野"
+    ],
+    "clubs": [
+      "利物浦"
+    ],
+    "image": "assets/players/scout-MID-30.jpg"
+  },
+  {
+    "id": "scout-MID-31",
+    "name": "中场候选 31",
+    "displayName": "中场候选 31",
+    "nationality": "英格兰",
+    "type": "传奇",
+    "peakYear": 2008,
+    "position": "CM",
+    "secondaryPositions": [
+      "DM"
+    ],
+    "foot": "右",
+    "overall": 85,
+    "pace": 85,
+    "shooting": 80,
+    "passing": 90,
+    "dribbling": 88,
+    "defending": 75,
+    "physical": 87,
+    "stamina": 89,
+    "creativity": 91,
+    "offBall": 88,
+    "defensiveAwareness": 75,
+    "consistency": 88,
+    "bigGame": 87,
+    "leadership": 78,
+    "injuryProneness": 24,
+    "traits": [
+      "组织视野"
+    ],
+    "clubs": [
+      "尤文图斯"
+    ],
+    "image": "assets/players/scout-MID-31.jpg"
+  },
+  {
+    "id": "scout-MID-32",
+    "name": "中场候选 32",
+    "displayName": "中场候选 32",
+    "nationality": "荷兰",
+    "type": "现役",
+    "peakYear": 2015,
+    "position": "DM",
+    "secondaryPositions": [
+      "AM"
+    ],
+    "foot": "右",
+    "overall": 84,
+    "pace": 84,
+    "shooting": 81,
+    "passing": 89,
+    "dribbling": 87,
+    "defending": 76,
+    "physical": 86,
+    "stamina": 88,
+    "creativity": 90,
+    "offBall": 87,
+    "defensiveAwareness": 76,
+    "consistency": 87,
+    "bigGame": 86,
+    "leadership": 79,
+    "injuryProneness": 25,
+    "traits": [
+      "组织视野"
+    ],
+    "clubs": [
+      "阿贾克斯"
+    ],
+    "image": "assets/players/scout-MID-32.jpg"
+  },
+  {
+    "id": "scout-MID-33",
+    "name": "中场候选 33",
+    "displayName": "中场候选 33",
+    "nationality": "西班牙",
+    "type": "现役",
+    "peakYear": 2022,
+    "position": "AM",
+    "secondaryPositions": [
+      "CM"
+    ],
+    "foot": "左",
+    "overall": 83,
+    "pace": 83,
+    "shooting": 82,
+    "passing": 88,
+    "dribbling": 86,
+    "defending": 77,
+    "physical": 85,
+    "stamina": 87,
+    "creativity": 89,
+    "offBall": 86,
+    "defensiveAwareness": 77,
+    "consistency": 86,
+    "bigGame": 85,
+    "leadership": 80,
+    "injuryProneness": 26,
+    "traits": [
+      "组织视野"
+    ],
+    "clubs": [
+      "皇家马德里"
+    ],
+    "image": "assets/players/scout-MID-33.jpg"
+  },
+  {
+    "id": "scout-MID-34",
+    "name": "中场候选 34",
+    "displayName": "中场候选 34",
+    "nationality": "巴西",
+    "type": "传奇",
+    "peakYear": 2011,
+    "position": "CM",
+    "secondaryPositions": [
+      "RM"
+    ],
+    "foot": "右",
+    "overall": 85,
+    "pace": 85,
+    "shooting": 83,
+    "passing": 90,
+    "dribbling": 88,
+    "defending": 78,
+    "physical": 87,
+    "stamina": 89,
+    "creativity": 91,
+    "offBall": 88,
+    "defensiveAwareness": 78,
+    "consistency": 88,
+    "bigGame": 87,
+    "leadership": 81,
+    "injuryProneness": 27,
+    "traits": [
+      "组织视野"
+    ],
+    "clubs": [
+      "巴塞罗那"
+    ],
+    "image": "assets/players/scout-MID-34.jpg"
+  },
+  {
+    "id": "scout-MID-35",
+    "name": "中场候选 35",
+    "displayName": "中场候选 35",
+    "nationality": "法国",
+    "type": "现役",
+    "peakYear": 2020,
+    "position": "RM",
+    "secondaryPositions": [
+      "CM"
+    ],
+    "foot": "右",
+    "overall": 84,
+    "pace": 84,
+    "shooting": 84,
+    "passing": 89,
+    "dribbling": 87,
+    "defending": 79,
+    "physical": 86,
+    "stamina": 88,
+    "creativity": 90,
+    "offBall": 87,
+    "defensiveAwareness": 79,
+    "consistency": 87,
+    "bigGame": 86,
+    "leadership": 82,
+    "injuryProneness": 28,
+    "traits": [
+      "组织视野"
+    ],
+    "clubs": [
+      "拜仁慕尼黑"
+    ],
+    "image": "assets/players/scout-MID-35.jpg"
+  },
+  {
+    "id": "scout-MID-36",
+    "name": "中场候选 36",
+    "displayName": "中场候选 36",
+    "nationality": "意大利",
+    "type": "现役",
+    "peakYear": 2019,
+    "position": "CM",
+    "secondaryPositions": [
+      "DM"
+    ],
+    "foot": "右",
+    "overall": 83,
+    "pace": 83,
+    "shooting": 78,
+    "passing": 88,
+    "dribbling": 86,
+    "defending": 80,
+    "physical": 85,
+    "stamina": 87,
+    "creativity": 89,
+    "offBall": 86,
+    "defensiveAwareness": 75,
+    "consistency": 86,
+    "bigGame": 85,
+    "leadership": 83,
+    "injuryProneness": 29,
+    "traits": [
+      "组织视野"
+    ],
+    "clubs": [
+      "曼城"
+    ],
+    "image": "assets/players/scout-MID-36.jpg"
+  },
+  {
+    "id": "scout-MID-37",
+    "name": "中场候选 37",
+    "displayName": "中场候选 37",
+    "nationality": "德国",
+    "type": "传奇",
+    "peakYear": 2014,
+    "position": "DM",
+    "secondaryPositions": [
+      "AM"
+    ],
+    "foot": "左",
+    "overall": 84,
+    "pace": 84,
+    "shooting": 79,
+    "passing": 89,
+    "dribbling": 87,
+    "defending": 75,
+    "physical": 86,
+    "stamina": 88,
+    "creativity": 90,
+    "offBall": 87,
+    "defensiveAwareness": 76,
+    "consistency": 87,
+    "bigGame": 86,
+    "leadership": 84,
+    "injuryProneness": 30,
+    "traits": [
+      "组织视野"
+    ],
+    "clubs": [
+      "AC米兰"
+    ],
+    "image": "assets/players/scout-MID-37.jpg"
+  },
+  {
+    "id": "scout-MID-38",
+    "name": "中场候选 38",
+    "displayName": "中场候选 38",
+    "nationality": "阿根廷",
+    "type": "现役",
+    "peakYear": 2017,
+    "position": "AM",
+    "secondaryPositions": [
+      "CM"
+    ],
+    "foot": "右",
+    "overall": 83,
+    "pace": 83,
+    "shooting": 80,
+    "passing": 88,
+    "dribbling": 86,
+    "defending": 76,
+    "physical": 85,
+    "stamina": 87,
+    "creativity": 89,
+    "offBall": 86,
+    "defensiveAwareness": 77,
+    "consistency": 86,
+    "bigGame": 85,
+    "leadership": 85,
+    "injuryProneness": 31,
+    "traits": [
+      "组织视野"
+    ],
+    "clubs": [
+      "利物浦"
+    ],
+    "image": "assets/players/scout-MID-38.jpg"
+  },
+  {
+    "id": "scout-MID-39",
+    "name": "中场候选 39",
+    "displayName": "中场候选 39",
+    "nationality": "英格兰",
+    "type": "现役",
+    "peakYear": 2016,
+    "position": "CM",
+    "secondaryPositions": [
+      "RM"
+    ],
+    "foot": "右",
+    "overall": 82,
+    "pace": 82,
+    "shooting": 81,
+    "passing": 87,
+    "dribbling": 85,
+    "defending": 77,
+    "physical": 84,
+    "stamina": 86,
+    "creativity": 88,
+    "offBall": 85,
+    "defensiveAwareness": 78,
+    "consistency": 85,
+    "bigGame": 84,
+    "leadership": 86,
+    "injuryProneness": 32,
+    "traits": [
+      "组织视野"
+    ],
+    "clubs": [
+      "尤文图斯"
+    ],
+    "image": "assets/players/scout-MID-39.jpg"
+  },
+  {
+    "id": "scout-MID-40",
+    "name": "中场候选 40",
+    "displayName": "中场候选 40",
+    "nationality": "荷兰",
+    "type": "传奇",
+    "peakYear": 2017,
+    "position": "RM",
+    "secondaryPositions": [
+      "CM"
+    ],
+    "foot": "右",
+    "overall": 84,
+    "pace": 84,
+    "shooting": 82,
+    "passing": 89,
+    "dribbling": 87,
+    "defending": 78,
+    "physical": 86,
+    "stamina": 88,
+    "creativity": 90,
+    "offBall": 87,
+    "defensiveAwareness": 79,
+    "consistency": 87,
+    "bigGame": 86,
+    "leadership": 87,
+    "injuryProneness": 33,
+    "traits": [
+      "组织视野"
+    ],
+    "clubs": [
+      "阿贾克斯"
+    ],
+    "image": "assets/players/scout-MID-40.jpg"
+  },
+  {
+    "id": "scout-MID-41",
+    "name": "中场候选 41",
+    "displayName": "中场候选 41",
+    "nationality": "西班牙",
+    "type": "现役",
+    "peakYear": 2022,
+    "position": "CM",
+    "secondaryPositions": [
+      "DM"
+    ],
+    "foot": "左",
+    "overall": 83,
+    "pace": 83,
+    "shooting": 83,
+    "passing": 88,
+    "dribbling": 86,
+    "defending": 79,
+    "physical": 85,
+    "stamina": 87,
+    "creativity": 89,
+    "offBall": 86,
+    "defensiveAwareness": 75,
+    "consistency": 86,
+    "bigGame": 85,
+    "leadership": 88,
+    "injuryProneness": 34,
+    "traits": [
+      "组织视野"
+    ],
+    "clubs": [
+      "皇家马德里"
+    ],
+    "image": "assets/players/scout-MID-41.jpg"
+  },
+  {
+    "id": "scout-MID-42",
+    "name": "中场候选 42",
+    "displayName": "中场候选 42",
+    "nationality": "巴西",
+    "type": "现役",
+    "peakYear": 2021,
+    "position": "DM",
+    "secondaryPositions": [
+      "AM"
+    ],
+    "foot": "右",
+    "overall": 82,
+    "pace": 82,
+    "shooting": 84,
+    "passing": 87,
+    "dribbling": 85,
+    "defending": 80,
+    "physical": 84,
+    "stamina": 86,
+    "creativity": 88,
+    "offBall": 85,
+    "defensiveAwareness": 76,
+    "consistency": 85,
+    "bigGame": 84,
+    "leadership": 89,
+    "injuryProneness": 35,
+    "traits": [
+      "组织视野"
+    ],
+    "clubs": [
+      "巴塞罗那"
+    ],
+    "image": "assets/players/scout-MID-42.jpg"
+  },
+  {
+    "id": "scout-MID-43",
+    "name": "中场候选 43",
+    "displayName": "中场候选 43",
+    "nationality": "法国",
+    "type": "传奇",
+    "peakYear": 2000,
+    "position": "AM",
+    "secondaryPositions": [
+      "CM"
+    ],
+    "foot": "右",
+    "overall": 83,
+    "pace": 83,
+    "shooting": 78,
+    "passing": 88,
+    "dribbling": 86,
+    "defending": 75,
+    "physical": 85,
+    "stamina": 87,
+    "creativity": 89,
+    "offBall": 86,
+    "defensiveAwareness": 77,
+    "consistency": 86,
+    "bigGame": 85,
+    "leadership": 90,
+    "injuryProneness": 15,
+    "traits": [
+      "组织视野"
+    ],
+    "clubs": [
+      "拜仁慕尼黑"
+    ],
+    "image": "assets/players/scout-MID-43.jpg"
+  },
+  {
+    "id": "scout-MID-44",
+    "name": "中场候选 44",
+    "displayName": "中场候选 44",
+    "nationality": "意大利",
+    "type": "现役",
+    "peakYear": 2019,
+    "position": "CM",
+    "secondaryPositions": [
+      "RM"
+    ],
+    "foot": "右",
+    "overall": 82,
+    "pace": 82,
+    "shooting": 79,
+    "passing": 87,
+    "dribbling": 85,
+    "defending": 76,
+    "physical": 84,
+    "stamina": 86,
+    "creativity": 88,
+    "offBall": 85,
+    "defensiveAwareness": 78,
+    "consistency": 85,
+    "bigGame": 84,
+    "leadership": 91,
+    "injuryProneness": 16,
+    "traits": [
+      "组织视野"
+    ],
+    "clubs": [
+      "曼城"
+    ],
+    "image": "assets/players/scout-MID-44.jpg"
+  },
+  {
+    "id": "scout-MID-45",
+    "name": "中场候选 45",
+    "displayName": "中场候选 45",
+    "nationality": "德国",
+    "type": "现役",
+    "peakYear": 2018,
+    "position": "RM",
+    "secondaryPositions": [
+      "CM"
+    ],
+    "foot": "左",
+    "overall": 81,
+    "pace": 81,
+    "shooting": 80,
+    "passing": 86,
+    "dribbling": 84,
+    "defending": 77,
+    "physical": 83,
+    "stamina": 85,
+    "creativity": 87,
+    "offBall": 84,
+    "defensiveAwareness": 79,
+    "consistency": 84,
+    "bigGame": 83,
+    "leadership": 70,
+    "injuryProneness": 17,
+    "traits": [
+      "组织视野"
+    ],
+    "clubs": [
+      "AC米兰"
+    ],
+    "image": "assets/players/scout-MID-45.jpg"
+  },
+  {
+    "id": "scout-FW-1",
+    "name": "前锋候选 01",
+    "displayName": "前锋候选 01",
+    "nationality": "西班牙",
+    "type": "传奇",
+    "peakYear": 1998,
+    "position": "FW",
+    "secondaryPositions": [
+      "FW"
+    ],
+    "foot": "左",
+    "overall": 90,
+    "pace": 94,
+    "shooting": 88,
+    "passing": 88,
+    "dribbling": 90,
+    "defending": 43,
+    "physical": 92,
+    "stamina": 94,
+    "creativity": 90,
+    "offBall": 93,
+    "defensiveAwareness": 43,
+    "consistency": 93,
+    "bigGame": 92,
+    "leadership": 70,
+    "injuryProneness": 15,
+    "traits": [
+      "禁区嗅觉"
+    ],
+    "clubs": [
+      "皇家马德里"
+    ],
+    "image": "assets/players/scout-FW-1.jpg"
+  },
+  {
+    "id": "scout-FW-2",
+    "name": "前锋候选 02",
+    "displayName": "前锋候选 02",
+    "nationality": "巴西",
+    "type": "现役",
+    "peakYear": 2021,
+    "position": "FW",
+    "secondaryPositions": [
+      "LW"
+    ],
+    "foot": "右",
+    "overall": 89,
+    "pace": 93,
+    "shooting": 89,
+    "passing": 87,
+    "dribbling": 89,
+    "defending": 44,
+    "physical": 91,
+    "stamina": 93,
+    "creativity": 89,
+    "offBall": 92,
+    "defensiveAwareness": 44,
+    "consistency": 92,
+    "bigGame": 91,
+    "leadership": 71,
+    "injuryProneness": 16,
+    "traits": [
+      "禁区嗅觉"
+    ],
+    "clubs": [
+      "巴塞罗那"
+    ],
+    "image": "assets/players/scout-FW-2.jpg"
+  },
+  {
+    "id": "scout-FW-3",
+    "name": "前锋候选 03",
+    "displayName": "前锋候选 03",
+    "nationality": "法国",
+    "type": "现役",
+    "peakYear": 2020,
+    "position": "LW",
+    "secondaryPositions": [
+      "RW"
+    ],
+    "foot": "右",
+    "overall": 88,
+    "pace": 92,
+    "shooting": 90,
+    "passing": 86,
+    "dribbling": 88,
+    "defending": 45,
+    "physical": 90,
+    "stamina": 92,
+    "creativity": 88,
+    "offBall": 91,
+    "defensiveAwareness": 45,
+    "consistency": 91,
+    "bigGame": 90,
+    "leadership": 72,
+    "injuryProneness": 17,
+    "traits": [
+      "禁区嗅觉"
+    ],
+    "clubs": [
+      "拜仁慕尼黑"
+    ],
+    "image": "assets/players/scout-FW-3.jpg"
+  },
+  {
+    "id": "scout-FW-4",
+    "name": "前锋候选 04",
+    "displayName": "前锋候选 04",
+    "nationality": "意大利",
+    "type": "传奇",
+    "peakYear": 2001,
+    "position": "RW",
+    "secondaryPositions": [
+      "FW"
+    ],
+    "foot": "右",
+    "overall": 90,
+    "pace": 94,
+    "shooting": 91,
+    "passing": 88,
+    "dribbling": 90,
+    "defending": 46,
+    "physical": 92,
+    "stamina": 94,
+    "creativity": 90,
+    "offBall": 93,
+    "defensiveAwareness": 46,
+    "consistency": 93,
+    "bigGame": 92,
+    "leadership": 73,
+    "injuryProneness": 18,
+    "traits": [
+      "禁区嗅觉"
+    ],
+    "clubs": [
+      "曼城"
+    ],
+    "image": "assets/players/scout-FW-4.jpg"
+  },
+  {
+    "id": "scout-FW-5",
+    "name": "前锋候选 05",
+    "displayName": "前锋候选 05",
+    "nationality": "德国",
+    "type": "现役",
+    "peakYear": 2018,
+    "position": "FW",
+    "secondaryPositions": [
+      "FW"
+    ],
+    "foot": "左",
+    "overall": 89,
+    "pace": 93,
+    "shooting": 92,
+    "passing": 87,
+    "dribbling": 89,
+    "defending": 47,
+    "physical": 91,
+    "stamina": 93,
+    "creativity": 89,
+    "offBall": 92,
+    "defensiveAwareness": 47,
+    "consistency": 92,
+    "bigGame": 91,
+    "leadership": 74,
+    "injuryProneness": 19,
+    "traits": [
+      "禁区嗅觉"
+    ],
+    "clubs": [
+      "AC米兰"
+    ],
+    "image": "assets/players/scout-FW-5.jpg"
+  },
+  {
+    "id": "scout-FW-6",
+    "name": "前锋候选 06",
+    "displayName": "前锋候选 06",
+    "nationality": "阿根廷",
+    "type": "现役",
+    "peakYear": 2017,
+    "position": "FW",
+    "secondaryPositions": [
+      "LW"
+    ],
+    "foot": "右",
+    "overall": 88,
+    "pace": 92,
+    "shooting": 93,
+    "passing": 86,
+    "dribbling": 88,
+    "defending": 48,
+    "physical": 90,
+    "stamina": 92,
+    "creativity": 88,
+    "offBall": 91,
+    "defensiveAwareness": 43,
+    "consistency": 91,
+    "bigGame": 90,
+    "leadership": 75,
+    "injuryProneness": 20,
+    "traits": [
+      "禁区嗅觉"
+    ],
+    "clubs": [
+      "利物浦"
+    ],
+    "image": "assets/players/scout-FW-6.jpg"
+  },
+  {
+    "id": "scout-FW-7",
+    "name": "前锋候选 07",
+    "displayName": "前锋候选 07",
+    "nationality": "英格兰",
+    "type": "传奇",
+    "peakYear": 2004,
+    "position": "LW",
+    "secondaryPositions": [
+      "RW"
+    ],
+    "foot": "右",
+    "overall": 89,
+    "pace": 93,
+    "shooting": 94,
+    "passing": 87,
+    "dribbling": 89,
+    "defending": 43,
+    "physical": 91,
+    "stamina": 93,
+    "creativity": 89,
+    "offBall": 92,
+    "defensiveAwareness": 44,
+    "consistency": 92,
+    "bigGame": 91,
+    "leadership": 76,
+    "injuryProneness": 21,
+    "traits": [
+      "禁区嗅觉"
+    ],
+    "clubs": [
+      "尤文图斯"
+    ],
+    "image": "assets/players/scout-FW-7.jpg"
+  },
+  {
+    "id": "scout-FW-8",
+    "name": "前锋候选 08",
+    "displayName": "前锋候选 08",
+    "nationality": "荷兰",
+    "type": "现役",
+    "peakYear": 2015,
+    "position": "RW",
+    "secondaryPositions": [
+      "FW"
+    ],
+    "foot": "右",
+    "overall": 88,
+    "pace": 92,
+    "shooting": 88,
+    "passing": 86,
+    "dribbling": 88,
+    "defending": 44,
+    "physical": 90,
+    "stamina": 92,
+    "creativity": 88,
+    "offBall": 91,
+    "defensiveAwareness": 45,
+    "consistency": 91,
+    "bigGame": 90,
+    "leadership": 77,
+    "injuryProneness": 22,
+    "traits": [
+      "禁区嗅觉"
+    ],
+    "clubs": [
+      "阿贾克斯"
+    ],
+    "image": "assets/players/scout-FW-8.jpg"
+  },
+  {
+    "id": "scout-FW-9",
+    "name": "前锋候选 09",
+    "displayName": "前锋候选 09",
+    "nationality": "西班牙",
+    "type": "现役",
+    "peakYear": 2022,
+    "position": "FW",
+    "secondaryPositions": [
+      "FW"
+    ],
+    "foot": "左",
+    "overall": 87,
+    "pace": 91,
+    "shooting": 89,
+    "passing": 85,
+    "dribbling": 87,
+    "defending": 45,
+    "physical": 89,
+    "stamina": 91,
+    "creativity": 87,
+    "offBall": 90,
+    "defensiveAwareness": 46,
+    "consistency": 90,
+    "bigGame": 89,
+    "leadership": 78,
+    "injuryProneness": 23,
+    "traits": [
+      "禁区嗅觉"
+    ],
+    "clubs": [
+      "皇家马德里"
+    ],
+    "image": "assets/players/scout-FW-9.jpg"
+  },
+  {
+    "id": "scout-FW-10",
+    "name": "前锋候选 10",
+    "displayName": "前锋候选 10",
+    "nationality": "巴西",
+    "type": "传奇",
+    "peakYear": 2007,
+    "position": "FW",
+    "secondaryPositions": [
+      "LW"
+    ],
+    "foot": "右",
+    "overall": 89,
+    "pace": 93,
+    "shooting": 90,
+    "passing": 87,
+    "dribbling": 89,
+    "defending": 46,
+    "physical": 91,
+    "stamina": 93,
+    "creativity": 89,
+    "offBall": 92,
+    "defensiveAwareness": 47,
+    "consistency": 92,
+    "bigGame": 91,
+    "leadership": 79,
+    "injuryProneness": 24,
+    "traits": [
+      "禁区嗅觉"
+    ],
+    "clubs": [
+      "巴塞罗那"
+    ],
+    "image": "assets/players/scout-FW-10.jpg"
+  },
+  {
+    "id": "scout-FW-11",
+    "name": "前锋候选 11",
+    "displayName": "前锋候选 11",
+    "nationality": "法国",
+    "type": "现役",
+    "peakYear": 2020,
+    "position": "LW",
+    "secondaryPositions": [
+      "RW"
+    ],
+    "foot": "右",
+    "overall": 88,
+    "pace": 92,
+    "shooting": 91,
+    "passing": 86,
+    "dribbling": 88,
+    "defending": 47,
+    "physical": 90,
+    "stamina": 92,
+    "creativity": 88,
+    "offBall": 91,
+    "defensiveAwareness": 43,
+    "consistency": 91,
+    "bigGame": 90,
+    "leadership": 80,
+    "injuryProneness": 25,
+    "traits": [
+      "禁区嗅觉"
+    ],
+    "clubs": [
+      "拜仁慕尼黑"
+    ],
+    "image": "assets/players/scout-FW-11.jpg"
+  },
+  {
+    "id": "scout-FW-12",
+    "name": "前锋候选 12",
+    "displayName": "前锋候选 12",
+    "nationality": "意大利",
+    "type": "现役",
+    "peakYear": 2019,
+    "position": "RW",
+    "secondaryPositions": [
+      "FW"
+    ],
+    "foot": "右",
+    "overall": 87,
+    "pace": 91,
+    "shooting": 92,
+    "passing": 85,
+    "dribbling": 87,
+    "defending": 48,
+    "physical": 89,
+    "stamina": 91,
+    "creativity": 87,
+    "offBall": 90,
+    "defensiveAwareness": 44,
+    "consistency": 90,
+    "bigGame": 89,
+    "leadership": 81,
+    "injuryProneness": 26,
+    "traits": [
+      "禁区嗅觉"
+    ],
+    "clubs": [
+      "曼城"
+    ],
+    "image": "assets/players/scout-FW-12.jpg"
+  },
+  {
+    "id": "scout-FW-13",
+    "name": "前锋候选 13",
+    "displayName": "前锋候选 13",
+    "nationality": "德国",
+    "type": "传奇",
+    "peakYear": 2010,
+    "position": "FW",
+    "secondaryPositions": [
+      "FW"
+    ],
+    "foot": "左",
+    "overall": 88,
+    "pace": 92,
+    "shooting": 93,
+    "passing": 86,
+    "dribbling": 88,
+    "defending": 43,
+    "physical": 90,
+    "stamina": 92,
+    "creativity": 88,
+    "offBall": 91,
+    "defensiveAwareness": 45,
+    "consistency": 91,
+    "bigGame": 90,
+    "leadership": 82,
+    "injuryProneness": 27,
+    "traits": [
+      "禁区嗅觉"
+    ],
+    "clubs": [
+      "AC米兰"
+    ],
+    "image": "assets/players/scout-FW-13.jpg"
+  },
+  {
+    "id": "scout-FW-14",
+    "name": "前锋候选 14",
+    "displayName": "前锋候选 14",
+    "nationality": "阿根廷",
+    "type": "现役",
+    "peakYear": 2017,
+    "position": "FW",
+    "secondaryPositions": [
+      "LW"
+    ],
+    "foot": "右",
+    "overall": 87,
+    "pace": 91,
+    "shooting": 94,
+    "passing": 85,
+    "dribbling": 87,
+    "defending": 44,
+    "physical": 89,
+    "stamina": 91,
+    "creativity": 87,
+    "offBall": 90,
+    "defensiveAwareness": 46,
+    "consistency": 90,
+    "bigGame": 89,
+    "leadership": 83,
+    "injuryProneness": 28,
+    "traits": [
+      "禁区嗅觉"
+    ],
+    "clubs": [
+      "利物浦"
+    ],
+    "image": "assets/players/scout-FW-14.jpg"
+  },
+  {
+    "id": "scout-FW-15",
+    "name": "前锋候选 15",
+    "displayName": "前锋候选 15",
+    "nationality": "英格兰",
+    "type": "现役",
+    "peakYear": 2016,
+    "position": "LW",
+    "secondaryPositions": [
+      "RW"
+    ],
+    "foot": "右",
+    "overall": 86,
+    "pace": 90,
+    "shooting": 88,
+    "passing": 84,
+    "dribbling": 86,
+    "defending": 45,
+    "physical": 88,
+    "stamina": 90,
+    "creativity": 86,
+    "offBall": 89,
+    "defensiveAwareness": 47,
+    "consistency": 89,
+    "bigGame": 88,
+    "leadership": 84,
+    "injuryProneness": 29,
+    "traits": [
+      "禁区嗅觉"
+    ],
+    "clubs": [
+      "尤文图斯"
+    ],
+    "image": "assets/players/scout-FW-15.jpg"
+  },
+  {
+    "id": "scout-FW-16",
+    "name": "前锋候选 16",
+    "displayName": "前锋候选 16",
+    "nationality": "荷兰",
+    "type": "传奇",
+    "peakYear": 2013,
+    "position": "RW",
+    "secondaryPositions": [
+      "FW"
+    ],
+    "foot": "右",
+    "overall": 88,
+    "pace": 92,
+    "shooting": 89,
+    "passing": 86,
+    "dribbling": 88,
+    "defending": 46,
+    "physical": 90,
+    "stamina": 92,
+    "creativity": 88,
+    "offBall": 91,
+    "defensiveAwareness": 43,
+    "consistency": 91,
+    "bigGame": 90,
+    "leadership": 85,
+    "injuryProneness": 30,
+    "traits": [
+      "禁区嗅觉"
+    ],
+    "clubs": [
+      "阿贾克斯"
+    ],
+    "image": "assets/players/scout-FW-16.jpg"
+  },
+  {
+    "id": "scout-FW-17",
+    "name": "前锋候选 17",
+    "displayName": "前锋候选 17",
+    "nationality": "西班牙",
+    "type": "现役",
+    "peakYear": 2022,
+    "position": "FW",
+    "secondaryPositions": [
+      "FW"
+    ],
+    "foot": "左",
+    "overall": 87,
+    "pace": 91,
+    "shooting": 90,
+    "passing": 85,
+    "dribbling": 87,
+    "defending": 47,
+    "physical": 89,
+    "stamina": 91,
+    "creativity": 87,
+    "offBall": 90,
+    "defensiveAwareness": 44,
+    "consistency": 90,
+    "bigGame": 89,
+    "leadership": 86,
+    "injuryProneness": 31,
+    "traits": [
+      "禁区嗅觉"
+    ],
+    "clubs": [
+      "皇家马德里"
+    ],
+    "image": "assets/players/scout-FW-17.jpg"
+  },
+  {
+    "id": "scout-FW-18",
+    "name": "前锋候选 18",
+    "displayName": "前锋候选 18",
+    "nationality": "巴西",
+    "type": "现役",
+    "peakYear": 2021,
+    "position": "FW",
+    "secondaryPositions": [
+      "LW"
+    ],
+    "foot": "右",
+    "overall": 86,
+    "pace": 90,
+    "shooting": 91,
+    "passing": 84,
+    "dribbling": 86,
+    "defending": 48,
+    "physical": 88,
+    "stamina": 90,
+    "creativity": 86,
+    "offBall": 89,
+    "defensiveAwareness": 45,
+    "consistency": 89,
+    "bigGame": 88,
+    "leadership": 87,
+    "injuryProneness": 32,
+    "traits": [
+      "禁区嗅觉"
+    ],
+    "clubs": [
+      "巴塞罗那"
+    ],
+    "image": "assets/players/scout-FW-18.jpg"
+  },
+  {
+    "id": "scout-FW-19",
+    "name": "前锋候选 19",
+    "displayName": "前锋候选 19",
+    "nationality": "法国",
+    "type": "传奇",
+    "peakYear": 2016,
+    "position": "LW",
+    "secondaryPositions": [
+      "RW"
+    ],
+    "foot": "右",
+    "overall": 87,
+    "pace": 91,
+    "shooting": 92,
+    "passing": 85,
+    "dribbling": 87,
+    "defending": 43,
+    "physical": 89,
+    "stamina": 91,
+    "creativity": 87,
+    "offBall": 90,
+    "defensiveAwareness": 46,
+    "consistency": 90,
+    "bigGame": 89,
+    "leadership": 88,
+    "injuryProneness": 33,
+    "traits": [
+      "禁区嗅觉"
+    ],
+    "clubs": [
+      "拜仁慕尼黑"
+    ],
+    "image": "assets/players/scout-FW-19.jpg"
+  },
+  {
+    "id": "scout-FW-20",
+    "name": "前锋候选 20",
+    "displayName": "前锋候选 20",
+    "nationality": "意大利",
+    "type": "现役",
+    "peakYear": 2019,
+    "position": "RW",
+    "secondaryPositions": [
+      "FW"
+    ],
+    "foot": "右",
+    "overall": 86,
+    "pace": 90,
+    "shooting": 93,
+    "passing": 84,
+    "dribbling": 86,
+    "defending": 44,
+    "physical": 88,
+    "stamina": 90,
+    "creativity": 86,
+    "offBall": 89,
+    "defensiveAwareness": 47,
+    "consistency": 89,
+    "bigGame": 88,
+    "leadership": 89,
+    "injuryProneness": 34,
+    "traits": [
+      "禁区嗅觉"
+    ],
+    "clubs": [
+      "曼城"
+    ],
+    "image": "assets/players/scout-FW-20.jpg"
+  },
+  {
+    "id": "scout-FW-21",
+    "name": "前锋候选 21",
+    "displayName": "前锋候选 21",
+    "nationality": "德国",
+    "type": "现役",
+    "peakYear": 2018,
+    "position": "FW",
+    "secondaryPositions": [
+      "FW"
+    ],
+    "foot": "左",
+    "overall": 85,
+    "pace": 89,
+    "shooting": 94,
+    "passing": 83,
+    "dribbling": 85,
+    "defending": 45,
+    "physical": 87,
+    "stamina": 89,
+    "creativity": 85,
+    "offBall": 88,
+    "defensiveAwareness": 43,
+    "consistency": 88,
+    "bigGame": 87,
+    "leadership": 90,
+    "injuryProneness": 35,
+    "traits": [
+      "禁区嗅觉"
+    ],
+    "clubs": [
+      "AC米兰"
+    ],
+    "image": "assets/players/scout-FW-21.jpg"
+  },
+  {
+    "id": "scout-FW-22",
+    "name": "前锋候选 22",
+    "displayName": "前锋候选 22",
+    "nationality": "阿根廷",
+    "type": "传奇",
+    "peakYear": 1999,
+    "position": "FW",
+    "secondaryPositions": [
+      "LW"
+    ],
+    "foot": "右",
+    "overall": 87,
+    "pace": 91,
+    "shooting": 88,
+    "passing": 85,
+    "dribbling": 87,
+    "defending": 46,
+    "physical": 89,
+    "stamina": 91,
+    "creativity": 87,
+    "offBall": 90,
+    "defensiveAwareness": 44,
+    "consistency": 90,
+    "bigGame": 89,
+    "leadership": 91,
+    "injuryProneness": 15,
+    "traits": [
+      "禁区嗅觉"
+    ],
+    "clubs": [
+      "利物浦"
+    ],
+    "image": "assets/players/scout-FW-22.jpg"
+  },
+  {
+    "id": "scout-FW-23",
+    "name": "前锋候选 23",
+    "displayName": "前锋候选 23",
+    "nationality": "英格兰",
+    "type": "现役",
+    "peakYear": 2016,
+    "position": "LW",
+    "secondaryPositions": [
+      "RW"
+    ],
+    "foot": "右",
+    "overall": 86,
+    "pace": 90,
+    "shooting": 89,
+    "passing": 84,
+    "dribbling": 86,
+    "defending": 47,
+    "physical": 88,
+    "stamina": 90,
+    "creativity": 86,
+    "offBall": 89,
+    "defensiveAwareness": 45,
+    "consistency": 89,
+    "bigGame": 88,
+    "leadership": 70,
+    "injuryProneness": 16,
+    "traits": [
+      "禁区嗅觉"
+    ],
+    "clubs": [
+      "尤文图斯"
+    ],
+    "image": "assets/players/scout-FW-23.jpg"
+  },
+  {
+    "id": "scout-FW-24",
+    "name": "前锋候选 24",
+    "displayName": "前锋候选 24",
+    "nationality": "荷兰",
+    "type": "现役",
+    "peakYear": 2015,
+    "position": "RW",
+    "secondaryPositions": [
+      "FW"
+    ],
+    "foot": "右",
+    "overall": 85,
+    "pace": 89,
+    "shooting": 90,
+    "passing": 83,
+    "dribbling": 85,
+    "defending": 48,
+    "physical": 87,
+    "stamina": 89,
+    "creativity": 85,
+    "offBall": 88,
+    "defensiveAwareness": 46,
+    "consistency": 88,
+    "bigGame": 87,
+    "leadership": 71,
+    "injuryProneness": 17,
+    "traits": [
+      "禁区嗅觉"
+    ],
+    "clubs": [
+      "阿贾克斯"
+    ],
+    "image": "assets/players/scout-FW-24.jpg"
+  },
+  {
+    "id": "scout-FW-25",
+    "name": "前锋候选 25",
+    "displayName": "前锋候选 25",
+    "nationality": "西班牙",
+    "type": "传奇",
+    "peakYear": 2002,
+    "position": "FW",
+    "secondaryPositions": [
+      "FW"
+    ],
+    "foot": "左",
+    "overall": 86,
+    "pace": 90,
+    "shooting": 91,
+    "passing": 84,
+    "dribbling": 86,
+    "defending": 43,
+    "physical": 88,
+    "stamina": 90,
+    "creativity": 86,
+    "offBall": 89,
+    "defensiveAwareness": 47,
+    "consistency": 89,
+    "bigGame": 88,
+    "leadership": 72,
+    "injuryProneness": 18,
+    "traits": [
+      "禁区嗅觉"
+    ],
+    "clubs": [
+      "皇家马德里"
+    ],
+    "image": "assets/players/scout-FW-25.jpg"
+  },
+  {
+    "id": "scout-FW-26",
+    "name": "前锋候选 26",
+    "displayName": "前锋候选 26",
+    "nationality": "巴西",
+    "type": "现役",
+    "peakYear": 2021,
+    "position": "FW",
+    "secondaryPositions": [
+      "LW"
+    ],
+    "foot": "右",
+    "overall": 85,
+    "pace": 89,
+    "shooting": 92,
+    "passing": 83,
+    "dribbling": 85,
+    "defending": 44,
+    "physical": 87,
+    "stamina": 89,
+    "creativity": 85,
+    "offBall": 88,
+    "defensiveAwareness": 43,
+    "consistency": 88,
+    "bigGame": 87,
+    "leadership": 73,
+    "injuryProneness": 19,
+    "traits": [
+      "禁区嗅觉"
+    ],
+    "clubs": [
+      "巴塞罗那"
+    ],
+    "image": "assets/players/scout-FW-26.jpg"
+  },
+  {
+    "id": "scout-FW-27",
+    "name": "前锋候选 27",
+    "displayName": "前锋候选 27",
+    "nationality": "法国",
+    "type": "现役",
+    "peakYear": 2020,
+    "position": "LW",
+    "secondaryPositions": [
+      "RW"
+    ],
+    "foot": "右",
+    "overall": 84,
+    "pace": 88,
+    "shooting": 93,
+    "passing": 82,
+    "dribbling": 84,
+    "defending": 45,
+    "physical": 86,
+    "stamina": 88,
+    "creativity": 84,
+    "offBall": 87,
+    "defensiveAwareness": 44,
+    "consistency": 87,
+    "bigGame": 86,
+    "leadership": 74,
+    "injuryProneness": 20,
+    "traits": [
+      "禁区嗅觉"
+    ],
+    "clubs": [
+      "拜仁慕尼黑"
+    ],
+    "image": "assets/players/scout-FW-27.jpg"
+  },
+  {
+    "id": "scout-FW-28",
+    "name": "前锋候选 28",
+    "displayName": "前锋候选 28",
+    "nationality": "意大利",
+    "type": "传奇",
+    "peakYear": 2005,
+    "position": "RW",
+    "secondaryPositions": [
+      "FW"
+    ],
+    "foot": "右",
+    "overall": 86,
+    "pace": 90,
+    "shooting": 94,
+    "passing": 84,
+    "dribbling": 86,
+    "defending": 46,
+    "physical": 88,
+    "stamina": 90,
+    "creativity": 86,
+    "offBall": 89,
+    "defensiveAwareness": 45,
+    "consistency": 89,
+    "bigGame": 88,
+    "leadership": 75,
+    "injuryProneness": 21,
+    "traits": [
+      "禁区嗅觉"
+    ],
+    "clubs": [
+      "曼城"
+    ],
+    "image": "assets/players/scout-FW-28.jpg"
+  },
+  {
+    "id": "scout-FW-29",
+    "name": "前锋候选 29",
+    "displayName": "前锋候选 29",
+    "nationality": "德国",
+    "type": "现役",
+    "peakYear": 2018,
+    "position": "FW",
+    "secondaryPositions": [
+      "FW"
+    ],
+    "foot": "左",
+    "overall": 85,
+    "pace": 89,
+    "shooting": 88,
+    "passing": 83,
+    "dribbling": 85,
+    "defending": 47,
+    "physical": 87,
+    "stamina": 89,
+    "creativity": 85,
+    "offBall": 88,
+    "defensiveAwareness": 46,
+    "consistency": 88,
+    "bigGame": 87,
+    "leadership": 76,
+    "injuryProneness": 22,
+    "traits": [
+      "禁区嗅觉"
+    ],
+    "clubs": [
+      "AC米兰"
+    ],
+    "image": "assets/players/scout-FW-29.jpg"
+  },
+  {
+    "id": "scout-FW-30",
+    "name": "前锋候选 30",
+    "displayName": "前锋候选 30",
+    "nationality": "阿根廷",
+    "type": "现役",
+    "peakYear": 2017,
+    "position": "FW",
+    "secondaryPositions": [
+      "LW"
+    ],
+    "foot": "右",
+    "overall": 84,
+    "pace": 88,
+    "shooting": 89,
+    "passing": 82,
+    "dribbling": 84,
+    "defending": 48,
+    "physical": 86,
+    "stamina": 88,
+    "creativity": 84,
+    "offBall": 87,
+    "defensiveAwareness": 47,
+    "consistency": 87,
+    "bigGame": 86,
+    "leadership": 77,
+    "injuryProneness": 23,
+    "traits": [
+      "禁区嗅觉"
+    ],
+    "clubs": [
+      "利物浦"
+    ],
+    "image": "assets/players/scout-FW-30.jpg"
+  },
+  {
+    "id": "scout-FW-31",
+    "name": "前锋候选 31",
+    "displayName": "前锋候选 31",
+    "nationality": "英格兰",
+    "type": "传奇",
+    "peakYear": 2008,
+    "position": "LW",
+    "secondaryPositions": [
+      "RW"
+    ],
+    "foot": "右",
+    "overall": 85,
+    "pace": 89,
+    "shooting": 90,
+    "passing": 83,
+    "dribbling": 85,
+    "defending": 43,
+    "physical": 87,
+    "stamina": 89,
+    "creativity": 85,
+    "offBall": 88,
+    "defensiveAwareness": 43,
+    "consistency": 88,
+    "bigGame": 87,
+    "leadership": 78,
+    "injuryProneness": 24,
+    "traits": [
+      "禁区嗅觉"
+    ],
+    "clubs": [
+      "尤文图斯"
+    ],
+    "image": "assets/players/scout-FW-31.jpg"
+  }
+]

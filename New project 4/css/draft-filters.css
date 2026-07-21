@@ -1,0 +1,55 @@
+/* Keep all draft filters readable inside the narrower player-pool column. */
+.filters {
+  flex-wrap: wrap;
+  align-items: stretch;
+}
+
+.filters select {
+  flex: 1 1 130px;
+  min-width: 0;
+  max-width: none;
+}
+
+.filters span {
+  flex: 0 0 auto;
+  align-self: center;
+  white-space: nowrap;
+}
+
+.player-card[data-card-select] {
+  cursor: pointer;
+}
+
+.player-card[data-card-select]:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+
+.draft-footer .draft-skip-button {
+  margin-left: auto;
+}
+
+@media (max-width: 1120px) {
+  .filters select {
+    flex-basis: 145px;
+  }
+}
+
+@media (max-width: 520px) {
+  .filters select {
+    flex-basis: calc(50% - 4px);
+  }
+
+  .filters span {
+    width: 100%;
+  }
+
+  .draft-footer {
+    flex-wrap: wrap;
+  }
+
+  .draft-footer > span {
+    max-width: none;
+    width: 100%;
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "name": "legend-eleven-draft",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node tests/audit.test.mjs && node tests/draft.test.mjs && node tests/draft-ai.test.mjs && node tests/stage3.test.mjs && node tests/stage4.test.mjs && node tests/stage5.test.mjs && node tests/stage6-draft-system.test.mjs",
+    "balance": "node scripts/balanceTest.mjs",
+    "balance:live": "node scripts/liveBalanceTest.mjs",
+    "serve": "node scripts/localServer.mjs"
+  }
+}

@@ -1,0 +1,10 @@
+[
+  {"id":"aurora","name":"极光竞技","shortName":"AUR","stadium":"极光穹顶","badge":"assets/teams/aurora.svg","colors":["#21d4fd","#1746a2"]},
+  {"id":"ironvale","name":"铁谷联队","shortName":"IRV","stadium":"铸造者公园","badge":"assets/teams/ironvale.svg","colors":["#f1a208","#25283d"]},
+  {"id":"solaris","name":"日冕城","shortName":"SOL","stadium":"日冕球场","badge":"assets/teams/solaris.svg","colors":["#ff5f6d","#ffc371"]},
+  {"id":"tide","name":"潮汐海港","shortName":"TID","stadium":"海角体育场","badge":"assets/teams/tide.svg","colors":["#00c6ff","#0072ff"]},
+  {"id":"verdant","name":"翠岭流浪者","shortName":"VRD","stadium":"绿冠球场","badge":"assets/teams/verdant.svg","colors":["#9be15d","#00a86b"]},
+  {"id":"nocturne","name":"夜曲俱乐部","shortName":"NOC","stadium":"月影球场","badge":"assets/teams/nocturne.svg","colors":["#b721ff","#21d4fd"]},
+  {"id":"atlas","name":"阿特拉斯","shortName":"ATL","stadium":"泰坦竞技场","badge":"assets/teams/atlas.svg","colors":["#ff9966","#ff5e62"]},
+  {"id":"summit","name":"巅峰体育会","shortName":"SUM","stadium":"峰顶球场","badge":"assets/teams/summit.svg","colors":["#e2e2e2","#596164"]}
+]
